@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>AI Infra &amp; Semiconductor Weekly · 2026-12-28</title>
+  <meta name="description" content="AI 인프라·반도체 임원 주간보고 (2026-12-21 ~ 2026-12-28): OpenAI 컴퓨팅 지급액, SB Energy·Nscale 자금조달, S&amp;P 엔비디아 등급, HBM4E 조기 양산, 메모리 LTA 7년·마이크론 RPO $172B.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123c69'/%3E%3Ctext x='32' y='40' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='white' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-base="../" data-page="archive" data-date="2026-12-28">
+<a class="skip-link" href="#sec-summary">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="AI Infra &amp; Semiconductor Weekly 홈">
+      <span class="brand-mark" aria-hidden="true">AI·S</span>
+      <span class="brand-name">AI Infra &amp; Semiconductor Weekly<span class="brand-sub">Executive Briefing</span></span>
+    </a>
+    <div class="header-meta">
+      <span class="issue-chip"><span class="dot" aria-hidden="true"></span>2026-12-28 · 조사 12-21 ~ 12-28</span>
+      <span class="select-wrap">
+        <select id="issueSelect" aria-label="회차 아카이브 선택" disabled>
+          <option value="issues/2026-12-28.html" selected>2026-12-28 · 2026-12-21 ~ 2026-12-28</option>
+        </select>
+      </span>
+      <a class="btn" href="../issues/2026-12-28.html" title="이 호의 영구 아카이브 페이지">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg>
+        <span class="btn-label">아카이브</span>
+      </a>
+      <button type="button" class="btn" id="printBtn" title="인쇄 또는 PDF로 저장">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        <span class="btn-label">인쇄 / PDF</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="quick-nav" aria-label="목차 빠른 이동">
+  <div class="wrap quick-nav-inner">
+      <a class="qnav-link" href="#sec-summary"><span class="n">00</span>요약</a>
+      <a class="qnav-link" href="#sec-coverage"><span class="n">01</span>채널 범위</a>
+      <a class="qnav-link" href="#sec-news"><span class="n">02</span>뉴스 10건</a>
+      <a class="qnav-link" href="#sec-themes"><span class="n">03</span>투자 테마</a>
+      <a class="qnav-link" href="#sec-products"><span class="n">04</span>품목별 영향</a>
+      <a class="qnav-link" href="#sec-monitoring"><span class="n">05</span>모니터링</a>
+      <a class="qnav-link" href="#sec-appendix"><span class="n">06</span>부록</a>
+  </div>
+</nav>
+
+<div class="wrap" style="padding-top:14px"><div class="callout neutral">이 페이지는 <strong>2026-12-28 호의 영구 아카이브 사본</strong>입니다. 최신 호는 <a href="../index.html">메인 페이지</a>에서 볼 수 있습니다.</div></div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="pageTitle">
+  <div class="wrap">
+    <div class="hero-eyebrow">Executive Weekly Briefing · 2026-12-28</div>
+    <h1 id="pageTitle">AI 인프라 자금조달의 균열과 메모리 실수요<br>— 2027년 1분기, 누가 위험을 지는가</h1>
+    <p class="hero-lead">
+      삼성 이영진 글로벌 AI/SW(<span class="mono">Samsung_Global_AI_SW</span>)와 루팡(<span class="mono">bornlupin</span>) 두 공개 텔레그램 채널의
+      2026-12-21 ~ 2026-12-28 실제 게시글만을 원천으로, AI 인프라 자금조달·CapEx·메모리 실수요를 정리한 주간 리포트입니다.
+    </p>
+    <div class="hero-meta">
+      <span class="meta-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span><strong>발행일</strong> 2026-12-28 (월)</span>
+      </span>
+      <span class="meta-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span><strong>조사 기간</strong> 2026-12-21 00:00 ~ 2026-12-28 08:05 KST</span>
+      </span>
+      <span class="meta-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span><strong>작성 기준</strong> 2026-12-28 08:05 KST</span>
+      </span>
+      <span class="meta-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+        <span><strong>필수 모니터링 채널 (2개 한정)</strong> 삼성 이영진 글로벌 AI/SW · 루팡</span>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KPI HIGHLIGHTS ============ -->
+<section class="wrap" aria-label="핵심 지표 하이라이트">
+  <div class="kpi-grid">
+    <article class="kpi-card kpi-green">
+      <div class="kpi-label">반도체 수출 (12/1~20)</div>
+      <div class="kpi-value">$39.3B</div>
+      <span class="kpi-delta">▲ +237.3% YoY</span>
+      <p class="kpi-note">전체 수출의 <strong>49.8%</strong>(+22.7%p). 1~20일 기준 사상 최대. D램·낸드·SSD 수출금액·단가 모두 역대 최고치 경신.</p>
+      <div class="kpi-source"><span class="badge badge-official">공식 확인</span> 관세청 · 12/21</div>
+    </article>
+
+    <article class="kpi-card">
+      <div class="kpi-label">OpenAI 2027년 컴퓨팅 지급액</div>
+      <div class="kpi-value">≥ $90B</div>
+      <span class="kpi-delta" style="color:var(--amber);background:var(--amber-soft)">The Information 추산</span>
+      <p class="kpi-note">2028년 $120~160B 전망. 2030년까지 <strong>$750B</strong> 지출·용량 200MW → 30GW 계획. 2027년 매출 목표($105B)의 약 86%.</p>
+      <div class="kpi-source"><span class="badge badge-press">언론 보도</span> 삼성 채널 5421 · 12/24</div>
+    </article>
+
+    <article class="kpi-card kpi-purple">
+      <div class="kpi-label">마이크론 잔여수행의무 (RPO)</div>
+      <div class="kpi-value">$172B</div>
+      <span class="kpi-delta" style="color:var(--purple);background:var(--purple-soft)">직전 분기 $134B → +28%</span>
+      <p class="kpi-note">고객 선수금(계약부채) <strong>$26.7B</strong>(전분기 $12.9B). 잔여 계약 매출 인식 기간 5년 → 7년 이내로 연장. LTA 최장 5년 → 7년.</p>
+      <div class="kpi-source"><span class="badge badge-press">언론 보도</span><span class="badge badge-official">공식 확인</span> Micron 10-Q · 12/18</div>
+    </article>
+
+    <article class="kpi-card kpi-gold">
+      <div class="kpi-label">엔비디아 잔존가치 보증</div>
+      <div class="kpi-value">$105B <small>(조건부)</small></div>
+      <span class="kpi-delta" style="color:var(--gold);background:var(--gold-soft)">4.25GW · 20년 감액</span>
+      <p class="kpi-note">SB Energy 오하이오 8GW 캠퍼스 중 4.25GW. 임차인 파산·미납 시에만 작동, 준공·자금조달이 전제. OpenAI는 현재 투자등급 임차인이 아님.</p>
+      <div class="kpi-source"><span class="badge badge-press">언론 보도</span> SB Energy S-1/A · 삼성 5435</div>
+    </article>
+  </div>
+</section>
+
+<main>
+<div class="wrap">
+
+<!-- ============ SECTION 0 ============ -->
+<section class="section" id="sec-summary">
+  <div class="section-head">
+    <div class="section-kicker">00 · EXECUTIVE SUMMARY</div>
+    <h2 class="section-title">임원 주간보고용 요약</h2>
+    <p class="section-desc">제목 후보 3개(택 1)와 핵심 보고 문안 5줄, 선정 10건 한 장 요약. 복사 버튼으로 사내 보고서에 바로 붙여넣을 수 있습니다.</p>
+  </div>
+
+  <h3 class="sub-head" id="title-candidates">제목 후보 (택 1)</h3>
+  <ol class="title-candidates">
+    <li class="title-candidate">
+      <span class="num">1</span>
+      <span class="txt" id="title-cand-1">「AI 인프라 자금조달의 균열과 메모리 실수요 — 2027년 1분기, 누가 위험을 지는가」</span>
+      <button type="button" class="copy-btn" data-copy-target="#title-cand-1" aria-label="제목 후보 1 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+    <li class="title-candidate">
+      <span class="num">2</span>
+      <span class="txt" id="title-cand-2">「계약 백로그와 설치 사이의 3중 시차: OpenAI·SB Energy·Nscale 자금 구조와 HBM·D램·eSSD 수요 점검 (12/21~12/28)」</span>
+      <button type="button" class="copy-btn" data-copy-target="#title-cand-2" aria-label="제목 후보 2 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+    <li class="title-candidate">
+      <span class="num">3</span>
+      <span class="txt" id="title-cand-3">「메모리는 이미 품귀(수출단가 +370%대), 병목은 돈이다 — AI 데이터센터 금융·보증·리스 구조 주간 점검」</span>
+      <button type="button" class="copy-btn" data-copy-target="#title-cand-3" aria-label="제목 후보 3 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+  </ol>
+
+  <h3 class="sub-head" id="key-lines">핵심 보고 문안 (5줄)</h3>
+  <ol class="key-lines">
+    <li class="key-line">
+      <span class="num">1</span>
+      <span class="txt" id="kl-1"><strong>수요는 데이터로 확인된다.</strong> 12월 1~20일 한국 반도체 수출은 <strong>393억 달러(+237.3% YoY, 전체 수출의 49.8%)</strong>로 1~20일 기준 사상 최대로, D램·낸드·SSD 수출금액과 단가가 모두 역대 최고치를 경신했다. (관세청, 12/21)</span>
+      <button type="button" class="copy-btn" data-copy-target="#kl-1" aria-label="핵심 문안 1 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+    <li class="key-line">
+      <span class="num">2</span>
+      <span class="txt" id="kl-2"><strong>그러나 병목은 '돈'으로 이동했다.</strong> OpenAI의 2027년 컴퓨팅 지급액이 <strong>최소 900억 달러</strong>(The Information 추산, 2030년까지 7,500억 달러 계획)로 추정되며 IPO 압력이 커졌고, <strong>소프트뱅크 SB Energy IPO 보류</strong>, <strong>엔스케일(Nscale) 앤트로픽향 데이터센터 공사 일시 중단</strong>, <strong>S&amp;P의 엔비디아 신용등급 AA→AA- 강등</strong>이 같은 주에 겹쳤다.</span>
+      <button type="button" class="copy-btn" data-copy-target="#kl-2" aria-label="핵심 문안 2 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+    <li class="key-line">
+      <span class="num">3</span>
+      <span class="txt" id="kl-3"><strong>위험 부담 주체가 공급자·스폰서·채권자로 이동 중이다.</strong> 엔비디아는 SB Energy 오하이오 8GW 캠퍼스 중 4.25GW에 <strong>최대 1,050억 달러 잔존가치 보증</strong>(조건부·20년 감액)을 제공했고, 동시에 수출통제 대응으로 <strong>"GPU 판매 → 소유권 유지·임대(반복매출)" 모델 전환</strong>을 공언했다. 이는 고객의 초기 자본 부담은 낮추지만, 가동률·진부화·신용 위험을 엔비디아와 채권자가 지게 된다.</span>
+      <button type="button" class="copy-btn" data-copy-target="#kl-3" aria-label="핵심 문안 3 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+    <li class="key-line">
+      <span class="num">4</span>
+      <span class="txt" id="kl-4"><strong>메모리 계약 가시성은 오히려 강화됐다.</strong> 삼성·SK하이닉스·마이크론의 장기공급계약(LTA)이 <strong>5년→7년</strong>으로 늘고, 마이크론 잔여수행의무(RPO)는 <strong>1,720억 달러</strong>, 고객 선수금(계약부채)은 <strong>267억 달러</strong>로 급증했다. SK하이닉스는 <strong>HBM4E 8단 32GB 조기 양산</strong>을 개시했다. (12/23~12/27)</span>
+      <button type="button" class="copy-btn" data-copy-target="#kl-4" aria-label="핵심 문안 4 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+    <li class="key-line">
+      <span class="num">5</span>
+      <span class="txt" id="kl-5"><strong>정책 변수는 커지지만 업황 전망은 유지된다.</strong> 미국 의회가 <strong>수출통제현대화법(AI Overwatch·Chip Security·MATCH)</strong>을 통과시킨 뒤 트럼프 대통령은 서명은 거부하되 거부권도 행사하지 않겠다고 밝혀(12/27 현지) 법률 확정이 전망된다. RBC·Etron 등은 동맹국 장비(ASML DUV 등) 리스크를 "관리 가능·단기 악재, 장기 호재"로 평가하며, DRAM 부족은 2028~2029년까지 이어질 전망이다.</span>
+      <button type="button" class="copy-btn" data-copy-target="#kl-5" aria-label="핵심 문안 5 복사">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span class="copy-label">복사</span>
+      </button>
+    </li>
+  </ol>
+  <div class="toolbar-inline no-print">
+    <button type="button" class="btn" data-copy-target=".key-line .txt" data-copy-mode="lines" data-copy-prefix="1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span class="copy-label">5줄 문안 전체 복사 (번호 포함)</span>
+    </button>
+  </div>
+
+  <h3 class="sub-head" id="onepager">한 장 요약 — 선정 10건</h3>
+  <div class="table-scroll">
+    <table class="data table-compact">
+      <thead>
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">헤드라인</th>
+          <th scope="col">게시일(KST)</th>
+          <th scope="col">사건일</th>
+          <th scope="col">채널(게시글)</th>
+          <th scope="col">태그</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num-col">1</td>
+          <td><a href="#news-1">OpenAI 2027년 컴퓨팅 지급액 최소 $90B·IPO 압력</a></td>
+          <td class="num-col">12-24 06:09</td>
+          <td>12-23(미국)</td>
+          <td>삼성 <a href="https://t.me/Samsung_Global_AI_SW/5421" target="_blank" rel="noopener noreferrer">5421</a></td>
+          <td><span class="badge badge-press">언론 보도</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">2</td>
+          <td><a href="#news-2">소프트뱅크 SB Energy IPO 보류, 오하이오 8GW·OpenAI $430B 리스 차질</a></td>
+          <td class="num-col">12-25 17:13</td>
+          <td>12-24~25(미국)</td>
+          <td>삼성 <a href="https://t.me/Samsung_Global_AI_SW/5435" target="_blank" rel="noopener noreferrer">5435</a></td>
+          <td><span class="badge badge-press">언론 보도</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">3</td>
+          <td><a href="#news-3">S&amp;P, 엔비디아 신용등급 AA→AA-(부정적)</a></td>
+          <td class="num-col">12-23 07:23</td>
+          <td>12-22(미국)</td>
+          <td>삼성 <a href="https://t.me/Samsung_Global_AI_SW/5411" target="_blank" rel="noopener noreferrer">5411</a></td>
+          <td><span class="badge badge-official">공식 확인</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">4</td>
+          <td><a href="#news-4">엔스케일, 자금조달 지연으로 앤트로픽향 웨스트버지니아 데이터센터 공사 중단</a></td>
+          <td class="num-col">12-21 14:24</td>
+          <td>12-09~10(미국)</td>
+          <td>삼성 <a href="https://t.me/Samsung_Global_AI_SW/5384" target="_blank" rel="noopener noreferrer">5384</a>(원문 <a href="https://t.me/Samsung_Global_AI_SW/5262" target="_blank" rel="noopener noreferrer">5262</a>, 12-10)</td>
+          <td><span class="badge badge-press">언론 보도</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">5</td>
+          <td><a href="#news-5">엔비디아, "판매 대신 소유권 유지·임대" 반복매출 모델 전환 시사</a></td>
+          <td class="num-col">12-22 20:59</td>
+          <td>12-22(미국)</td>
+          <td>루팡 <a href="https://t.me/bornlupin/21730" target="_blank" rel="noopener noreferrer">21730</a></td>
+          <td><span class="badge badge-official">공식 확인</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">6</td>
+          <td><a href="#news-6">스페이스X, 2027년 엔비디아 칩 약 $250B 구매 전망 + GB300 22만개로 3.6T 모델 20일 학습</a></td>
+          <td class="num-col">12-23 21:22 / 12-26 09:06</td>
+          <td>12-23(미국) / 12-25~26</td>
+          <td>루팡 <a href="https://t.me/bornlupin/21741" target="_blank" rel="noopener noreferrer">21741</a> / 삼성 <a href="https://t.me/Samsung_Global_AI_SW/5439" target="_blank" rel="noopener noreferrer">5439</a></td>
+          <td><span class="badge badge-press">언론 보도</span> / <span class="badge badge-official">공식 확인</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">7</td>
+          <td><a href="#news-7">SK하이닉스, HBM4E 8단 32GB 개발 완료·조기 양산 개시</a></td>
+          <td class="num-col">12-27 12:10</td>
+          <td>12-27(KST)</td>
+          <td>루팡 <a href="https://t.me/bornlupin/21769" target="_blank" rel="noopener noreferrer">21769</a></td>
+          <td><span class="badge badge-official">공식 확인</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">8</td>
+          <td><a href="#news-8">메모리 LTA 5년→7년 확대, 마이크론 RPO $172B·선수금 $26.7B</a></td>
+          <td class="num-col">12-23 17:55</td>
+          <td>12-18 공시·12-23 보도</td>
+          <td>루팡 <a href="https://t.me/bornlupin/21740" target="_blank" rel="noopener noreferrer">21740</a></td>
+          <td><span class="badge badge-press">언론 보도</span>+<span class="badge badge-official">공식 확인</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">9</td>
+          <td><a href="#news-9">美 수출통제현대화법 통과 → 트럼프 서명 거부·거부권 미행사</a></td>
+          <td class="num-col">12-22 08:23 / 12-28 06:41</td>
+          <td>12-21(하원) / 12-27(서명 거부)</td>
+          <td>루팡 <a href="https://t.me/bornlupin/21720" target="_blank" rel="noopener noreferrer">21720</a> / 삼성 <a href="https://t.me/Samsung_Global_AI_SW/5446" target="_blank" rel="noopener noreferrer">5446</a></td>
+          <td><span class="badge badge-official">공식 확인</span></td>
+        </tr>
+        <tr>
+          <td class="num-col">10</td>
+          <td><a href="#news-10">12월 1~20일 수출 사상 최대, 반도체 $39.3B(+237.3%)·D램/SSD 단가 최고치</a></td>
+          <td class="num-col">12-21 09:04 / 11:50</td>
+          <td>12-21 관세청 발표</td>
+          <td>루팡 <a href="https://t.me/bornlupin/21699" target="_blank" rel="noopener noreferrer">21699</a> / <a href="https://t.me/bornlupin/21702" target="_blank" rel="noopener noreferrer">21702</a></td>
+          <td><span class="badge badge-official">공식 확인</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ SECTION 1 ============ -->
+<section class="section" id="sec-coverage">
+  <div class="section-head">
+    <div class="section-kicker">01 · DATA COVERAGE</div>
+    <h2 class="section-title">채널별 실제 조회 범위 및 접근 제한</h2>
+    <p class="section-desc">수집 방법, 채널별 실측 조회 범위, 중복·재게시 제거 내역을 그대로 공개합니다.</p>
+  </div>
+
+  <h3 class="sub-head" id="method">1-1. 수집 방법</h3>
+  <div class="card">
+    <ul style="margin:0;padding-left:19px">
+      <li>두 채널의 공개 미리보기(<span class="mono">https://t.me/s/{채널}</span>)를 <strong>순차 요청</strong>(Python urllib, 요청 간 약 1.8초 대기, 병렬 요청 없음)으로 가져왔고, <strong><span class="mono">?before={최소 게시글번호}</span></strong> 페이지네이션으로 대상 기간 시작(2026-12-21 00:00 KST) 이전 게시물이 나올 때까지 거슬러 올라갔다.</li>
+      <li>모든 응답은 <strong>HTTP 200</strong>(로그인·차단·리다이렉트 없음). 원본 HTML은 <span class="mono">tmp_work/ai_infra_weekly_20261228/raw/</span>에, 파싱 결과는 <span class="mono">tmp_work/ai_infra_weekly_20261228/tg_posts_all.json</span> 및 채널별 <span class="mono">*_posts_window.txt</span>에 저장했다.</li>
+      <li>게시 시각은 각 게시글의 <span class="mono">&lt;time datetime&gt;</span>(UTC)을 <strong>KST로 변환</strong>했다. (예: 2026-12-23T21:09Z → 2026-12-24 06:09 KST)</li>
+      <li>삼성 채널의 다수 게시글은 본문이 "…"로 잘린 <strong>요약 재게시(teaser)</strong> 형태이며, 링크로 원문 게시글을 가리킨다. 삼성 채널에서 본문이 잘린 요약 재게시는 <strong>14건</strong>이며, 이 중 원문이 조회 기간 이전인 7건(<span class="mono">5262, 5363, 4592, 5350, 5118, 5353, 5374</span>) 가운데 4건(<span class="mono">5262, 5363, 5350, 5374</span>)은 해당 채널의 원문 게시글을 <span class="mono">?embed=1</span>로 추가 조회해 사실관계를 확인했다(원문 게시일을 함께 표기). <span class="mono">4592, 5118, 5353</span>은 추가 조회하지 않아 요약문 범위만 사용했다.</li>
+    </ul>
+  </div>
+
+  <h3 class="sub-head" id="coverage-table">1-2. 채널별 조회 범위 (실측)</h3>
+  <div class="table-scroll">
+    <table class="data">
+      <thead>
+        <tr>
+          <th scope="col">항목</th>
+          <th scope="col">삼성 이영진 글로벌 AI/SW (<span class="mono">Samsung_Global_AI_SW</span>)</th>
+          <th scope="col">루팡 (<span class="mono">bornlupin</span>)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">조회 페이지 수</th>
+          <td>4페이지 (<span class="mono">p1</span>~<span class="mono">p4</span>, 모두 HTTP 200)</td>
+          <td>5페이지 (<span class="mono">p1</span>~<span class="mono">p5</span>, 모두 HTTP 200)</td>
+        </tr>
+        <tr>
+          <th scope="row">전체 수집 게시글(중복 제거)</th>
+          <td><strong>64건</strong> (ID 5363~5448)</td>
+          <td><strong>95건</strong> (ID 21676~21775)</td>
+        </tr>
+        <tr>
+          <th scope="row">대상 기간 내 게시글</th>
+          <td><strong>52건</strong></td>
+          <td><strong>79건</strong></td>
+        </tr>
+        <tr>
+          <th scope="row">대상 기간 내 최고(最古) 게시글</th>
+          <td><strong>#5378 · 2026-12-21 06:54 KST</strong></td>
+          <td><strong>#21692 · 2026-12-21 08:20 KST</strong></td>
+        </tr>
+        <tr>
+          <th scope="row">대상 기간 내 최신 게시글</th>
+          <td><strong>#5448 · 2026-12-28 07:54 KST</strong></td>
+          <td><strong>#21775 · 2026-12-28 07:08 KST</strong></td>
+        </tr>
+        <tr>
+          <th scope="row">기간 직전 게시글(경계 확인용)</th>
+          <td>#5377 · 2026-12-20 21:02 KST</td>
+          <td>#21691 · 2026-12-20 12:52 KST</td>
+        </tr>
+        <tr>
+          <th scope="row">페이지별 수집 범위(KST)</th>
+          <td>
+            p1: 12-24 13:40~12-28 07:54 (#5427~5448, 14건)<br>
+            p2: 12-22 15:10~12-24 12:19 (#5406~5426, 19건)<br>
+            p3: 12-21 23:47~12-22 14:58 (#5386~5405, 12건)<br>
+            p4: 12-19 09:35~12-21 17:06 (#5363~5385, 19건)
+          </td>
+          <td>
+            p1: 12-24 13:12~12-28 07:08 (#21756~21775, 18건)<br>
+            p2: 12-23 10:38~12-24 10:25 (#21736~21755, 20건)<br>
+            p3: 12-21 21:08~12-23 10:38 (#21716~21735, 18건)<br>
+            p4: 12-21 08:53~12-21 18:05 (#21696~21715, 19건)<br>
+            p5: 12-18 21:00~12-21 08:41 (#21676~21695, 20건)
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">대상 기간 내 일별 게시 수</th>
+          <td>12/21: 8 · 12/22: 15 · 12/23: 10 · 12/24: 8 · 12/25: 2 · 12/26: 3 · 12/27: 3 · 12/28: 3</td>
+          <td>12/21: 25 · 12/22: 11 · 12/23: 12 · 12/24: 15 · 12/25: 3 · 12/26: 6 · 12/27: 5 · 12/28: 2</td>
+        </tr>
+        <tr>
+          <th scope="row">ID 번호 공백(대상 기간 내)</th>
+          <td><strong>19개 번호</strong> 미수집: 5380, 5394, 5398~5404, 5410, 5425, 5428~5431, 5438, 5440~5442</td>
+          <td><strong>5개 번호</strong> 미수집: 21713, 21723, 21726, 21767~21768</td>
+        </tr>
+        <tr>
+          <th scope="row">접근 제한 여부</th>
+          <td><strong>없음</strong> (비로그인 공개 미리보기 200, 차단·캡차 없음)</td>
+          <td><strong>없음</strong> (비로그인 공개 미리보기 200, 차단·캡차 없음)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout" style="margin-top:14px">
+    <strong>조회 범위에 대한 판정</strong> — 두 채널 모두 기간 시작 직전 게시글(#5377 / #21691, 12-20)까지 확보했으므로 <strong>2026-12-21 00:00 KST ~ 2026-12-28 08:05 KST 구간을 빠짐없이 커버</strong>했다. 다만 공개 미리보기에서 보이지 않는 ID 공백(삼성 19개, 루팡 5개)은 <strong>삭제되었거나 게시글이 아닌 항목</strong>으로 추정되며, 내용은 확인할 수 없다(도구상 확인 불가). 삼성 채널은 잘린 요약 재게시가 많아, 요약만으로 확인되는 범위와 원문(기간 이전)을 구분해 표기했다.
+  </div>
+
+  <h3 class="sub-head" id="dedupe">1-3. 중복·재게시 제거 내역 (선정 전 정리)</h3>
+  <div class="table-scroll">
+    <table class="data">
+      <thead>
+        <tr>
+          <th scope="col">유형</th>
+          <th scope="col">중복 게시글</th>
+          <th scope="col">채택/처리</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>동일 사안 재게시(같은 주)</td>
+          <td>삼성 <span class="mono">5381</span> ↔ <span class="mono">5426</span> (EIM-1 목표 이탈), <span class="mono">5427</span>은 <span class="mono">5426</span> 요약</td>
+          <td>사실관계는 <span class="mono">5381</span> 기준, <span class="mono">5426</span>/<span class="mono">5427</span> 제외</td>
+        </tr>
+        <tr>
+          <td>〃</td>
+          <td>삼성 <span class="mono">5385</span> ↔ <span class="mono">5392</span> (GPT-6.3 Astra 수요/Tibo 발언)</td>
+          <td><span class="mono">5385</span> 대표, <span class="mono">5392</span> 제외</td>
+        </tr>
+        <tr>
+          <td>〃</td>
+          <td>삼성 <span class="mono">5387</span> ↔ <span class="mono">5389</span> (Opus 5.6·Sonnet 5.6)</td>
+          <td><span class="mono">5387</span> 대표(본 보고서 핵심 10건 외)</td>
+        </tr>
+        <tr>
+          <td>〃</td>
+          <td>삼성 <span class="mono">5437</span> ↔ <span class="mono">5443</span> (크리스마스 사용량 리셋)</td>
+          <td>중복, 핵심 10건 제외</td>
+        </tr>
+        <tr>
+          <td>〃</td>
+          <td>삼성 <span class="mono">5434</span> → <span class="mono">5444</span> → <span class="mono">5448</span> (Grok 4.8/4.9 로드맵·벤치마크)</td>
+          <td><span class="mono">5448</span> 최신본 기준(핵심 10건 외)</td>
+        </tr>
+        <tr>
+          <td>〃</td>
+          <td>루팡 <span class="mono">21774</span> ↔ <span class="mono">21775</span> (트럼프 수출통제법 성명) + 삼성 <span class="mono">5446</span></td>
+          <td>삼성 <span class="mono">5446</span>(원문 링크 有) 대표, 루팡 2건 보조</td>
+        </tr>
+        <tr>
+          <td>〃</td>
+          <td>루팡 <span class="mono">21708</span> ↔ <span class="mono">21709</span> (구독자 5만 축하)</td>
+          <td>핵심 10건 제외</td>
+        </tr>
+        <tr>
+          <td>기간 이전 원문의 요약 재게시</td>
+          <td>삼성 <span class="mono">5384</span>→원문 <span class="mono">5262</span>(12-10), <span class="mono">5393</span>→<span class="mono">5363</span>(12-19), <span class="mono">5397</span>→<span class="mono">4592</span>, <span class="mono">5418</span>→<span class="mono">5350</span>(12-18), <span class="mono">5432</span>→<span class="mono">5118</span>, <span class="mono">5434</span>→<span class="mono">5353</span>, <span class="mono">5445</span>→<span class="mono">5374</span>(12-20) / 기간 내 원문 재게시: <span class="mono">5406</span>→<span class="mono">5397</span>, <span class="mono">5389</span>→<span class="mono">5387</span>, <span class="mono">5444</span>→<span class="mono">5434</span> 등</td>
+          <td>게시일은 12/21~28, <strong>사건·원문 게시일은 12/10~20</strong>으로 분리 표기. <span class="mono">5262</span>·<span class="mono">5363</span>·<span class="mono">5350</span>·<span class="mono">5374</span>는 원문 추가 조회로 내용 확인</td>
+        </tr>
+        <tr>
+          <td>채널 간 동일 사안</td>
+          <td>SpaceX $250B(루팡 <span class="mono">21741</span>, 삼성 <span class="mono">5422</span> 요약), 트럼프 성명(삼성 <span class="mono">5446</span>·루팡 <span class="mono">21774</span>), Opus 5.6(삼성 <span class="mono">5387</span>·루팡 <span class="mono">21719</span>), 메모리 수출(루팡 <span class="mono">21698</span>·<span class="mono">21699</span>·<span class="mono">21701</span>·<span class="mono">21702</span>)</td>
+          <td>사안별 1건으로 병합, 대표 게시글 URL 사용</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ SECTION 2 ============ -->
+<section class="section" id="sec-news">
+  <div class="section-head">
+    <div class="section-kicker">02 · TOP 10 NEWS</div>
+    <h2 class="section-title">주요 신규 뉴스 10건</h2>
+    <p class="section-desc">중복 제거, AI 인프라 실수요·CapEx·재무·자금조달 중심. 태그를 눌러 정보 성격별로 필터링할 수 있습니다.</p>
+  </div>
+
+  <div class="callout neutral" style="margin-bottom:14px">
+    <strong>표기 규칙</strong> —
+    <span class="badge badge-official">공식 확인</span> 기업·정부·규제기관의 공식 발표/공시/법원·의회 기록 등 1차 자료 또는 당사자 공식 계정.
+    <span class="badge badge-press">언론 보도</span> 언론·통신·리서치 보도(익명 소식통 포함).
+    <span class="badge badge-opinion">채널 의견</span> 채널 운영자의 분석·코멘트.
+    <span class="badge badge-rumor">미확인 루머</span> 공식 확인 없는 공급망·관계자 전언.
+    <span class="badge badge-estimate">자체 추정</span> 본 리포트의 계산·해석.
+    <br>날짜는 <strong>게시일(KST)</strong>과 <strong>사건 발생일</strong>을 분리했다.
+  </div>
+
+  <div class="filter-bar no-print" role="group" aria-label="뉴스 정보 성격 필터">
+    <span class="filter-label">정보 성격 필터</span>
+    <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">전체 <span class="cnt">10</span></button>
+    <button type="button" class="filter-chip" data-filter="official" aria-pressed="false">공식 확인 <span class="cnt">8</span></button>
+    <button type="button" class="filter-chip" data-filter="press" aria-pressed="false">언론 보도 <span class="cnt">7</span></button>
+    <button type="button" class="filter-chip" data-filter="opinion" aria-pressed="false">채널 의견 <span class="cnt">0</span></button>
+    <button type="button" class="filter-chip" data-filter="rumor" aria-pressed="false">미확인 루머 <span class="cnt">0</span></button>
+    <button type="button" class="filter-chip" data-filter="estimate" aria-pressed="false">자체 추정 <span class="cnt">0</span></button>
+    <span class="filter-count">표시 <strong id="newsCount">10 / 10건</strong></span>
+  </div>
+
+  <div class="news-list" id="newsList">
+
+    <!-- NEWS 1 -->
+    <article class="news-card" id="news-1" data-primary="press" data-tags="press">
+      <div class="news-top">
+        <span class="news-num">NEWS 01</span>
+        <span class="badge badge-press">언론 보도</span>
+      </div>
+      <h3 class="news-title">OpenAI, 2027년 컴퓨팅 지급액 최소 900억 달러…IPO 필요성 확대</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>2026-12-24 06:09</dd>
+        <dt>사건(보도)일</dt>
+        <dd>2026-12-23 (미국, The Information)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>삼성 이영진 <a href="https://t.me/Samsung_Global_AI_SW/5421" target="_blank" rel="noopener noreferrer">https://t.me/Samsung_Global_AI_SW/5421</a> (일일 요약 <a href="https://t.me/Samsung_Global_AI_SW/5422" target="_blank" rel="noopener noreferrer">5422</a>, 12-24 07:11에도 동일 사안 언급)</dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-press">언론 보도</span> — The Information의 공개 계약·내부 전망·관계자 기반 <strong>추산</strong>이며 OpenAI 공식 수치가 아님(게시글에 원출처 링크는 없음)</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>컴퓨팅 지급액 추산: <strong>2027년 최소 900억 달러, 2028년 1,200억~1,600억 달러</strong>. 실제 지급액은 인프라 가동 일정·칩 구매 규모·성능에 따라 변동.</li>
+          <li>2030년까지 컴퓨팅에 <strong>7,500억 달러</strong> 지출, 용량 <strong>200MW → 30GW</strong> 확대 계획. 그러나 최근 2개월간 연환산 매출은 <strong>약 500억 달러</strong>에서 정체(WSJ 보도와 일치), 2027년 매출 목표 <strong>1,050억 달러</strong>.</li>
+          <li>현금 보유 <strong>1,300억 달러</strong>, 현금 소진 2026년 <strong>450억 달러</strong>(기존 전망 대비 +80%), 2027년 <strong>400억 달러</strong> 전망 → 추가 조달 없으면 2028년 초 현금 약 <strong>850억 달러</strong>까지 감소.</li>
+          <li>조달: 기업가치 <strong>1.25조 달러</strong> 기준 200억 달러 라운드에서 <strong>110억 달러</strong>만 확보(일부 기존 투자자 불참, 은행 신용한도 확대 난항). 완화책으로 지급 일정 조정, 컴퓨팅 재임대, 브로드컴 공동 개발 자체 칩 <strong>매각 후 재임대(sale-leaseback)</strong> 등 거론.</li>
+          <li>공급사별 약정(총액 / 2027년 예상 지급): <strong>오라클 3,000억 달러</strong>(250억 달러, 2027년 6월 개시 → 2028년 500억, 2029~2031년 연 600억), <strong>마이크로소프트 2,810억 달러</strong>(수백억 달러), <strong>아마존 1,380억 달러</strong>(최소 100억 달러), <strong>코어위브 224억 달러</strong>(40억 달러), <strong>세레브라스 200억 달러</strong>(70억 달러 미만), <strong>AMD 약 300억 달러</strong>(미확인). SB Energy 관련 비용은 2028년부터.</li>
+        </ul>
+        <h4>외부 원출처 (교차 확인)</h4>
+        <ul class="source-list">
+          <li><span class="src-name">The Information 원보도(유료) 재전송 — TNW</span> <a href="https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo" target="_blank" rel="noopener noreferrer">https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo</a></li>
+          <li><span class="src-name">Dealroom</span> <a href="https://dealroom.co/news/info-1p1aath-openai-wants-to-go-public-its-90-billion-compute-bill-may-force-its-hand/" target="_blank" rel="noopener noreferrer">https://dealroom.co/news/info-1p1aath-openai-wants-to-go-public-its-90-billion-compute-bill-may-force-its-hand/</a></li>
+          <li><span class="src-name">TradingView / ForexLive</span> <a href="https://www.tradingview.com/news/forexlive:63bca5b7f094b:0-openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/" target="_blank" rel="noopener noreferrer">https://www.tradingview.com/news/forexlive:63bca5b7f094b:0-openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/</a></li>
+        </ul>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        계약 "총액"(오라클 3,000억·SB Energy 430억 등)과 연도별 <strong>지급액</strong>은 다르다. 2027년 지급 추산치(≥$90B)는 2027년 매출 목표($105B)의 <strong>약 86%</strong>에 해당한다. 이는 (i) 메모리·GPU 발주가 '계약'으로는 확정되어 있어도 (ii) 고객의 현금 흐름이 IPO·추가 조달에 의존한다는 뜻이다.
+      </div>
+    </article>
+
+    <!-- NEWS 2 -->
+    <article class="news-card" id="news-2" data-primary="press" data-tags="press">
+      <div class="news-top">
+        <span class="news-num">NEWS 02</span>
+        <span class="badge badge-press">언론 보도</span>
+      </div>
+      <h3 class="news-title">소프트뱅크, SB Energy IPO 보류…오하이오 8GW·OpenAI 4,300억 달러 리스 자금조달 차질</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>2026-12-25 17:13</dd>
+        <dt>사건(보도)일</dt>
+        <dd>2026-12-24 밤~25일 (미국 Bloomberg)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>삼성 이영진 <a href="https://t.me/Samsung_Global_AI_SW/5435" target="_blank" rel="noopener noreferrer">https://t.me/Samsung_Global_AI_SW/5435</a></dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-press">언론 보도</span> — Bloomberg(익명 소식통) + SB Energy S-1/A 공시 수치. IPO 보류 자체는 회사 미확인(SoftBank 논평 거부)</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>SoftBank가 오하이오 데이터센터 개발사 <strong>SB Energy의 IPO를 잠정 보류</strong>. 지난 10월 말 목표 기업가치 약 <strong>500억 달러</strong>, 시장 여건 개선 시 재추진.</li>
+          <li>오하이오 프로젝트: <strong>데이터센터 건물 17개, 총 8GW(IT)</strong>, <strong>OpenAI와 20년 4,300억 달러 임대 계약</strong>. SB Energy의 데이터센터 구축 소요액은 <strong>약 1,760억 달러</strong>(매출 발생 전 대부분 지출), 목표 자금조달 비율 <strong>부채 90%·자기자본 10%</strong>.</li>
+          <li><strong>엔비디아 최대 1,050억 달러 신용보강(4.25GW)</strong>은 SB Energy의 <strong>자금조달 및 건설 완료가 전제</strong>. IPO 연계 엔비디아 추가 지분 투자 <strong>15억 달러</strong>도 지연.</li>
+          <li>SoftBank는 OpenAI에 약 <strong>650억 달러</strong> 투자, 최근 분기 금융비용 전년 대비 2배 이상, 5년물 CDS는 2009년 이후 최고 수준. 최근 <strong>S&amp;P의 엔비디아 신용등급 하향</strong>도 조달 비용 상승 요인.</li>
+          <li>SB Energy의 데이터센터 운영 경험은 텍사스 50MW 1개소 수준. 환경·습지 인허가 결정이 <strong>37일 연기돼 2027-01-29</strong>. 경영진은 수년 지연 시 <strong>말레이시아 용량 확대</strong>를 검토하나, 회사는 <strong>2028년 1단계 가동 목표 유지</strong>. 업계 전반으로 Nscale IPO 연기·Firmus IPO 철회도 언급.</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">Bloomberg 재전송 — Livemint</span> <a href="https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html" target="_blank" rel="noopener noreferrer">https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html</a></li>
+          <li><span class="src-name">SB Energy SEC Form S-1/A (2026-11-19)</span> <a href="https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm</a></li>
+        </ul>
+        <p class="note" style="margin-top:8px"><strong>S-1/A 확인 사항</strong>: 17개 20년 트리플넷 리스, <strong>2028~2032년 단계 개시</strong>, 8.0GW-IT 중 <strong>초기 4.25GW에 $105B 잔존가치 보증</strong>(GW당 247.06억 달러, 총 보상 상한 $105B, <strong>임차인 파산·미납 시에만 작동</strong>, 20년간 감액, 신용등급 상향 시 자동 종료, 나머지 3.78GW는 엔비디아 재량 옵션). <strong>OpenAI는 현재 투자등급 임차인이 아님</strong>이라고 명시.</p>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        4,300억 달러는 20년 <strong>임대료 총액</strong>이고, 1,760억 달러는 SB Energy의 <strong>프로젝트 CapEx</strong>로 서로 다른 개념이다. 자기자본 10%를 IPO로 메우려던 계획이 멈춘 상태에서 90% 부채 조달이 가능한지가 2027년 최대 관찰점이다. 보증은 '임대료 보증'이 아니라 <strong>잔존가치 보증</strong>이며 준공·자금조달이 전제라, 공사가 지연되면 보증도 작동하지 않는다(엔비디아 CFO도 "지연되면 보증은 없다"고 발언).
+      </div>
+    </article>
+
+    <!-- NEWS 3 -->
+    <article class="news-card" id="news-3" data-primary="official" data-tags="official">
+      <div class="news-top">
+        <span class="news-num">NEWS 03</span>
+        <span class="badge badge-official">공식 확인</span>
+      </div>
+      <h3 class="news-title">S&amp;P, 엔비디아 신용등급 AA→AA- 강등…"거버넌스·수출통제 리스크"</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>2026-12-23 07:23</dd>
+        <dt>사건 발생일</dt>
+        <dd>2026-12-22 12:02 EST (S&amp;P 발표)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>삼성 이영진 <a href="https://t.me/Samsung_Global_AI_SW/5411" target="_blank" rel="noopener noreferrer">https://t.me/Samsung_Global_AI_SW/5411</a> (일일 뉴스 요약; <a href="https://t.me/Samsung_Global_AI_SW/5435" target="_blank" rel="noopener noreferrer">5435</a>에서도 조달 비용 요인으로 인용)</dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-official">공식 확인</span> (S&amp;P Global Ratings 공식 액션; 게시글 자체에는 원출처 링크 없음)</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>S&amp;P는 엔비디아 장기 발행자 신용등급을 <strong>AA → AA-</strong>로 한 단계 강등, <strong>전망은 부정적(negative)</strong>. 내부통제 중대 취약점 공시, 경영진 감독 부족, 수출통제 위반 가능성 조사 등이 배경. 단기등급은 A-1+ 유지.</li>
+          <li>S&amp;P는 향후 강등 조건으로 <strong>엔비디아가 파트너·고객에 대한 공격적 신용지원을 확대해 조정 부채/EBITDA가 1.5배를 넘는 경우</strong>를 명시 → 엔비디아식 '공급자 금융(보증·리스)'의 확장 여력에 상한이 생길 수 있다.</li>
+          <li>같은 날 엔비디아 주가는 4.6% 하락, 5년 CDS는 147bp 상승해 126.85bp, 2031년 만기 4.5% 채권 금리는 5.71%로 상승(CNBC·Reuters 교차 확인).</li>
+          <li>동일 게시글에 "스페이스X, 아폴로·골드만삭스 주선 <strong>440억 달러 규모 GPU 금융</strong>에서 신용평가사 간 위험 판단이 엇갈림(파산 시 담보회수·채권 순위)"도 포함 → AI 인프라 채권의 회수 순위·담보가 새 쟁점.</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">S&amp;P Global Ratings</span> <a href="https://spcom-disclosure-next.use2.prod.ratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945" target="_blank" rel="noopener noreferrer">https://spcom-disclosure-next.use2.prod.ratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945</a></li>
+          <li><span class="src-name">CNBC</span> <a href="https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html" target="_blank" rel="noopener noreferrer">https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html</a></li>
+          <li><span class="src-name">Apollo (11-20, $44B GPU 노트 가격 확정)</span> <a href="https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671" target="_blank" rel="noopener noreferrer">https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671</a></li>
+        </ul>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        AI 인프라 신용의 최상단에 있던 엔비디아의 등급이 내려가고 CDS가 확대되면, 엔비디아 보증에 의존하는 SB Energy·네오클라우드의 조달 금리도 연동된다.
+      </div>
+    </article>
+
+    <!-- NEWS 4 -->
+    <article class="news-card" id="news-4" data-primary="press" data-tags="press official">
+      <div class="news-top">
+        <span class="news-num">NEWS 04</span>
+        <span class="badge badge-press">언론 보도</span>
+        <span class="badge badge-official">공식 확인</span>
+      </div>
+      <h3 class="news-title">엔스케일(Nscale), 자금조달 지연으로 앤트로픽향 웨스트버지니아 데이터센터 공사 일시 중단</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>2026-12-21 14:24 (요약 재게시 <span class="mono">5384</span>) · 원문 게시 <span class="mono">5262</span> 2026-12-10 13:55 KST</dd>
+        <dt>사건 발생일</dt>
+        <dd>2026-12-09~10 (미국)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>삼성 이영진 <a href="https://t.me/Samsung_Global_AI_SW/5384" target="_blank" rel="noopener noreferrer">https://t.me/Samsung_Global_AI_SW/5384</a> (원문 <a href="https://t.me/Samsung_Global_AI_SW/5262" target="_blank" rel="noopener noreferrer">https://t.me/Samsung_Global_AI_SW/5262</a>)</dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-press">언론 보도</span> + Nscale 공식 성명. 요약 재게시이므로 세부는 12/10 원문·공식 성명으로 확인</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>엔비디아 후원 영국 네오클라우드 <strong>Nscale</strong>이 웨스트버지니아주 모나크 컴퓨트 캠퍼스(앤트로픽향) 건설을 <strong>단계적으로 축소(일시 중단)</strong>. <strong>2027년 1분기 자금조달 완료</strong> 후 재개·가속 계획.</li>
+          <li>필요 자금: <strong>2027년 2월까지 확보</strong> 필요. 총 <strong>310억~325억 달러</strong>(첫 건물·전력 인프라 100억~105억, GPU·컴퓨팅 장비 210억~220억).</li>
+          <li>엔비디아와 <strong>첫 460MW 시설의 전력·건설 관련 신용 지원</strong>을 협상 중이나 장기화, <strong>계약 미체결</strong>.</li>
+          <li>앤트로픽은 1단계 컴퓨팅에 <strong>6년간 최대 446억 달러</strong> 계약. 단 <strong>Nscale이 자금조달·인도 조건을 충족하지 못하면 앤트로픽이 계약을 해지</strong>할 수 있음. 앤트로픽은 9/29 2번째 건물 추가 계약 권리를 행사했으나 60일 독점 협상 기간 경과(연장 미확인).</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">Reuters</span> <a href="https://www.reuters.com/5f374b32b07b/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/" target="_blank" rel="noopener noreferrer">https://www.reuters.com/5f374b32b07b/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/</a></li>
+          <li><span class="src-name">Nscale 성명</span> <a href="https://www.linkedin.com/posts/nscale-cloud_nscale-would-like-to-address-inaccuracies-activity-7537174183101878272-BqYb" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/posts/nscale-cloud_nscale-would-like-to-address-inaccuracies-activity-7537174183101878272-BqYb</a></li>
+          <li><span class="src-name">Construction Dive</span> <a href="https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/" target="_blank" rel="noopener noreferrer">https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/</a></li>
+        </ul>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        "최대 446억 달러 계약"은 <strong>해지 조항이 있는 조건부 수주</strong>다. 네오클라우드 2군의 백로그가 곧 반도체 확정 발주는 아니라는 사례.
+      </div>
+    </article>
+
+    <!-- NEWS 5 -->
+    <article class="news-card" id="news-5" data-primary="official" data-tags="official">
+      <div class="news-top">
+        <span class="news-num">NEWS 05</span>
+        <span class="badge badge-official">공식 확인</span>
+      </div>
+      <h3 class="news-title">엔비디아, "판매 대신 소유권 유지·임대" — 반복매출 모델로 전환 시사</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>2026-12-22 20:59</dd>
+        <dt>사건 발생일</dt>
+        <dd>2026-12-22 (미국, No Priors 팟캐스트 공개)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>루팡 <a href="https://t.me/bornlupin/21730" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21730</a></dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-official">공식 확인</span> — 젠슨 황 CEO 공개 인터뷰(당사자 발언). 루팡의 요약 정리이며 원영상·보도로 교차 확인</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>젠슨 황: "신뢰도 높은 미국·글로벌 파트너에게는 판매를 유지하되, <strong>수출통제 우려가 있는 거래에서는 엔비디아가 소유권을 유지하고 임대</strong>" → "주주에게는 <strong>세계 최대 반복매출 사업 중 하나</strong>를 구축하겠다". 도입 시기·임대료·매출 규모는 미공개.</li>
+          <li>소유권 유지로 제품의 물리적 위치·디지털 사용 현황을 <strong>전 수명주기 추적</strong>. 고객은 대규모 인프라 초기 자본 부담 완화, 엔비디아는 소프트웨어 업데이트로 GPU 경제수명 연장·장기 수익화.</li>
+          <li>거버넌스: 이사회 직속 <strong>최고준법책임자(CCO)</strong> 신설 추진, 미국 정보기관 출신 채용 확대, 최종 사용처 감시·전 과정 관리 강화. 게시글에는 그 밖에 "사이버보안 업무의 99%는 무료 오픈소스 AI로 처리해야 한다"는 주장과 크라우드스트라이크·팔로알토·시스코 협력 언급도 포함.</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">No Priors YouTube</span> <a href="https://www.youtube.com/watch?v=RW2ExRs1U3o" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=RW2ExRs1U3o</a></li>
+          <li><span class="src-name">Investing.com</span> <a href="https://www.investing.com/news/stock-market-news/nvidia-got-rich-selling-ai-chips-jensen-huang-says-renting-them-could-be-huge-5100695" target="_blank" rel="noopener noreferrer">https://www.investing.com/news/stock-market-news/nvidia-got-rich-selling-ai-chips-jensen-huang-says-renting-them-could-be-huge-5100695</a></li>
+          <li><span class="src-name">TrendForce</span> <a href="https://www.trendforce.com/news/2026/12/23/news-nvidias-jensen-huang-sees-huge-recurring-revenue-potential-in-gpu-rentals-but-utilization-risks-remain/" target="_blank" rel="noopener noreferrer">https://www.trendforce.com/news/2026/12/23/news-nvidias-jensen-huang-sees-huge-recurring-revenue-potential-in-gpu-rentals-but-utilization-risks-remain/</a></li>
+        </ul>
+        <p class="note" style="margin-top:8px"><strong>외부 보도(블룸버그 인용)</strong>: 미국 외 <strong>Vera Rubin 200</strong> 배치에서 GPU 시간당 임대료의 <strong>첫 약 $5는 엔비디아, 다음 $3은 클라우드, $8 초과분은 공유</strong>하는 다년 수익배분안이 제안됨. 조건 변동 가능.</p>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        (i) 클라우드의 선투자 부담↓ → 단기 설치 확대 요인, (ii) 그러나 엔비디아가 <strong>가동률·임대료·진부화 위험</strong>을 직접 부담 → "판매 인식"과 "실제 가동"의 시차가 커짐, (iii) 재무제표상 매출 인식이 일시불에서 리스·렌탈로 이동하면 GPU 사이클의 매출 변동성은 줄지만 회수 기간은 길어진다. S&amp;P가 지적한 "고객 신용지원 확대 시 등급 하락" 조건과 맞물려 확장 속도를 지켜볼 필요.
+      </div>
+    </article>
+
+    <!-- NEWS 6 -->
+    <article class="news-card" id="news-6" data-primary="press" data-tags="press official">
+      <div class="news-top">
+        <span class="news-num">NEWS 06</span>
+        <span class="badge badge-press">언론 보도</span>
+        <span class="badge badge-official">공식 확인</span>
+      </div>
+      <h3 class="news-title">스페이스X, 2027년 엔비디아 칩 약 2,500억 달러 구매 전망…GB300 22만개로 3.6T 모델 20일 학습</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>① 2026-12-23 21:22 (루팡 <span class="mono">21741</span>) ② 2026-12-26 09:06 (삼성 <span class="mono">5439</span>)</dd>
+        <dt>사건 발생일</dt>
+        <dd>① 2026-12-23 (미국 NYT) ② 2026-12-25~26 (머스크 X)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>루팡 <a href="https://t.me/bornlupin/21741" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21741</a> · 삼성 이영진 <a href="https://t.me/Samsung_Global_AI_SW/5439" target="_blank" rel="noopener noreferrer">https://t.me/Samsung_Global_AI_SW/5439</a> (요약 <a href="https://t.me/Samsung_Global_AI_SW/5422" target="_blank" rel="noopener noreferrer">5422</a> 12-24, <a href="https://t.me/Samsung_Global_AI_SW/5444" target="_blank" rel="noopener noreferrer">5444</a> 12-27 보조)</dd>
+        <dt>정보 성격</dt>
+        <dd>① <span class="badge badge-press">언론 보도</span>(NYT, 익명 소식통 1명 기반·양사 미확인·미서명 추정치) ② <span class="badge badge-official">공식 확인</span>(머스크 X 게시글, 자체 발표)</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>NYT: 스페이스X가 내년 <strong>약 2,500억 달러</strong> 규모 엔비디아 칩 구매 예정. 엔비디아 예상 매출 <strong>7,000억 달러</strong>의 약 1/3. 엔비디아가 할인·일부 부품 대기순서 우선권을 줬다고 소식통 4명. 양사 논평 거부.</li>
+          <li>머스크: 스페이스X가 <strong>엔비디아 GB300 GPU 22만 개</strong>로 <strong>3.6조 파라미터 루프 트랜스포머(k=2)</strong> 모델을 130조 토큰으로 <strong>약 20일</strong> 만에 학습(총 연산 <strong>약 2.5×10²⁶ FLOPs</strong>). 기존 JAX 스택은 4.5만 GPU 이상 확장이 어려워 6개월 이상 소요 → 자체 C/C++ 스택으로 1/9 이하 단축.</li>
+          <li>병목은 <strong>GPU 연산이 아니라 NVLink·이더넷 데이터 전송 처리량</strong>, 그리고 스트래글러. GPU 랙 평균 전력은 엔비디아 최대 정격(MaxP)의 50%를 상당폭 상회, 피크 약 90%, 전력 변동성 큼.</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">NYT</span> <a href="https://dnyuz.com/2026/12/23/inside-elon-musks-relationship-with-jensen-huang/" target="_blank" rel="noopener noreferrer">https://dnyuz.com/2026/12/23/inside-elon-musks-relationship-with-jensen-huang/</a></li>
+          <li><span class="src-name">머스크 X</span> <a href="https://x.com/elonmusk/status/2136508265571721228" target="_blank" rel="noopener noreferrer">https://x.com/elonmusk/status/2136508265571721228</a></li>
+          <li><span class="src-name">eWEEK (수치 성격 분리)</span> <a href="https://www.eweek.com/news/spacex-nvidia-250-billion-ai-chip-purchases-2027/" target="_blank" rel="noopener noreferrer">https://www.eweek.com/news/spacex-nvidia-250-billion-ai-chip-purchases-2027/</a></li>
+        </ul>
+        <p class="note" style="margin-top:8px"><strong>주의(외부 교차)</strong>: $250B는 <strong>확정 주문이 아님</strong>. 스페이스X의 2026-09-30 기준 2027년 취소불가 약정은 <strong>256억 달러</strong>(클라우드·스펙트럼 포함). 11-20 아폴로·골드만삭스 주선 <strong>440억 달러 노트</strong>(GPU 구매 자금)와 12-01 체결 <strong>최대 513억 달러 리스</strong>(리스업체가 장비 구매 후 임대)는 별개이며 <strong>서로 더해 '칩 주문'으로 집계하면 안 된다</strong>.</p>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        스페이스X는 NYT 보도 기준 데이터센터에 <strong>고급 엔비디아 칩 약 200만 개</strong>를 보유·앤트로픽·구글에 월 수십억 달러에 컴퓨팅 임대(AI 부문이 최대 매출원) → '하이퍼스케일러+네오클라우드+AI랩'의 성격을 동시에 가진 수요처. 반면 2027년 구매 추정치는 1인 소식통 기반이라 과대계상 위험이 크다.
+      </div>
+    </article>
+
+    <!-- NEWS 7 -->
+    <article class="news-card" id="news-7" data-primary="official" data-tags="official">
+      <div class="news-top">
+        <span class="news-num">NEWS 07</span>
+        <span class="badge badge-official">공식 확인</span>
+      </div>
+      <h3 class="news-title">SK하이닉스, HBM4E 8단 32GB 개발 완료·조기 양산 개시</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>2026-12-27 12:10</dd>
+        <dt>사건 발생일</dt>
+        <dd>2026-12-27 (서울, SK하이닉스 발표)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>루팡 <a href="https://t.me/bornlupin/21769" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21769</a></dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-official">공식 확인</span> (SK하이닉스 뉴스룸)</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>차세대 AI용 D램 <strong>HBM4E</strong> 개발 완료, <strong>8단 32GB(32Gb D램 8개 적층) 조기 양산</strong> 착수. 고객사 여러 곳에 인증용 양산품 공급, 시스템 최적화 가속.</li>
+          <li>고객 수요가 12단 48GB에서 <strong>8단 32GB 중심으로 이동</strong>(AI 알고리즘 발전으로 아키텍처 효율 향상, <strong>HBM 큐브</strong> 수요 급증). 6월부터 12단 샘플을 공급하면서 8단을 병행 준비해 양산 시점을 앞당김.</li>
+          <li>사양: <strong>핀당 16Gbps 초과</strong>, HBM4 대비 <strong>전력효율 20% 이상 개선</strong>. <strong>1c(6세대 10나노급) 32Gb D램 + 12nm 베이스 다이 + 어드밴스드 MR-MUF</strong>. 8단·12단 표준형 확대 + <strong>커스텀 HBM</strong> 개발 추진.</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">SK하이닉스 뉴스룸</span> <a href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank" rel="noopener noreferrer">https://news.skhynix.com/en/mass-production-hbm4e/</a></li>
+          <li><span class="src-name">연합뉴스</span> <a href="https://en.yna.co.kr/view/AEN20261227000500320" target="_blank" rel="noopener noreferrer">https://en.yna.co.kr/view/AEN20261227000500320</a></li>
+          <li><span class="src-name">Nikkei Asia</span> <a href="https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies" target="_blank" rel="noopener noreferrer">https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies</a></li>
+        </ul>
+        <p class="note" style="margin-top:8px"><strong>외부 코멘트(Omdia)</strong>: 이번 양산은 다수 고객용 <strong>상용 샘플</strong> 성격이 강하며, 실질 대량 양산은 <strong>엔비디아 Rubin Ultra 일정(이르면 2027년 하반기)</strong>에 달려 있다는 시각. 삼성전자는 HBM4E를 2027년 상반기 양산·하반기 확대 계획.</p>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        8단 전환은 12단 대비 적층 수는 줄지만 32Gb 1c 다이를 8개 쌓는 고용량 제품이며, 베이스 다이를 <strong>12nm 로직</strong>으로 유지 → 파운드리·첨단 로직 장비 수요와 HBM 웨이퍼 잠식(범용 D램 3~5배)이 동시에 이어진다.
+      </div>
+    </article>
+
+    <!-- NEWS 8 -->
+    <article class="news-card" id="news-8" data-primary="press" data-tags="press official">
+      <div class="news-top">
+        <span class="news-num">NEWS 08</span>
+        <span class="badge badge-press">언론 보도</span>
+        <span class="badge badge-official">공식 확인</span>
+      </div>
+      <h3 class="news-title">메모리 LTA 5년→7년 확대…마이크론 RPO 1,720억 달러·고객 선수금 267억 달러</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>2026-12-23 17:55</dd>
+        <dt>사건 발생일</dt>
+        <dd>2026-12-23 서울경제 단독 보도 / 마이크론 10-Q 제출 2026-12-18(분기 종료 12-03)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>루팡 <a href="https://t.me/bornlupin/21740" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21740</a></dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-press">언론 보도</span>(서울경제 단독) + <span class="badge badge-official">공식 확인</span>(마이크론 SEC 10-Q 수치)</dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>삼성전자·SK하이닉스가 빅테크와의 메모리 <strong>LTA 기간을 최장 5년 → 7년</strong>으로 확대(기존 5년 계약을 2년 연장, 연간 갱신 조건). 마이크론도 최근 7년으로 연장.</li>
+          <li>마이크론 <strong>2027회계연도 1분기 10-Q</strong>: 잔여 수행의무(<strong>RPO</strong>)가 직전 분기 <strong>1,340억 달러 → 1,720억 달러</strong>로 증가, 잔여 계약 매출 인식 기간을 <strong>5년 → 7년 이내</strong>로 연장.</li>
+          <li>삼성전자(10월): 대형 고객 10곳과 LTA, 10곳 협상 중. SK하이닉스: 14곳과 LTA.</li>
+          <li>다음 달 4분기 실적 발표에서 빅테크 <strong>선수금 예치 물량</strong> 대폭 확대 예상.</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">서울경제</span> <a href="https://www.sedaily.com/article/20130367" target="_blank" rel="noopener noreferrer">https://www.sedaily.com/article/20130367</a></li>
+          <li><span class="src-name">Micron Form 10-Q</span> <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm</a></li>
+        </ul>
+        <p class="note" style="margin-top:8px"><strong>10-Q 확인</strong>: 계약부채(고객 선수금) <strong>$26.69B</strong>(전분기 $12.91B), 회계연도 1분기 3개월간 선수금 유입 <strong>$13.78B</strong>, 신용장(L/C) <strong>$6.65B</strong>, 반환 예정 2028~2033년, RPO $172B 중 약 1/4은 향후 12개월·나머지는 7년 이내 인식, <strong>take-or-pay</strong> 구조가 다수.</p>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        LTA 7년·선수금·take-or-pay는 2027~2028년 메모리 매출의 <strong>확정성을 높이는</strong> 동시에, <strong>고객이 메모리 가격 상승을 2028년 이후까지 선점</strong>하려는 움직임(2028년 공급 충족률 70% 미만 추정, 메리츠)을 반영한다. 반대로 가격이 꺾이면 고객의 선수금·LTA 재협상 리스크가 2028년에 응축된다.
+      </div>
+    </article>
+
+    <!-- NEWS 9 -->
+    <article class="news-card" id="news-9" data-primary="official" data-tags="official press">
+      <div class="news-top">
+        <span class="news-num">NEWS 09</span>
+        <span class="badge badge-official">공식 확인</span>
+        <span class="badge badge-press">언론 보도</span>
+      </div>
+      <h3 class="news-title">美 수출통제현대화법 통과 → 트럼프, 서명은 거부·거부권도 미행사</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>① 2026-12-22 08:23 (루팡 <span class="mono">21720</span>) ② 2026-12-28 06:41 (삼성 <span class="mono">5446</span>, 루팡 <span class="mono">21774</span> 06:35)</dd>
+        <dt>사건 발생일</dt>
+        <dd>① 2026-12-21 하원 표결(331-0) ② 2026-12-27 (미국) Truth Social</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>루팡 <a href="https://t.me/bornlupin/21720" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21720</a> · 삼성 <a href="https://t.me/Samsung_Global_AI_SW/5446" target="_blank" rel="noopener noreferrer">https://t.me/Samsung_Global_AI_SW/5446</a> · 루팡 <a href="https://t.me/bornlupin/21774" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21774</a></dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-official">공식 확인</span> (의회 표결·Reuters, 트럼프 공식 계정) + <span class="badge badge-press">언론 보도</span></dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>하원 331-0 만장일치 통과(상원은 12-20 일요일 새벽 만장일치). <strong>AI Overwatch Act</strong>(의회 수출 감독), <strong>Chip Security Act</strong>(칩 추적), <strong>MATCH Act</strong>(동맹국 중국향 장비 수출통제 의무화, <strong>ASML 액침 DUV</strong> 포함) 통합 패키지. EU·네덜란드 강력 반발.</li>
+          <li>트럼프(12-27): "2026년 수출통제현대화법에 <strong>서명하지 않겠다</strong>. 불필요하고 중국과의 관계에 심각한 피해를 주기 때문" · "미국 농민 피해가 크다" · "거의 모든 반도체가 중국(대만!)에서 생산된다" · "관세로 미국에 공장이 들어오고 머지않아 전 세계 반도체의 50% 이상을 미국에서 생산할 수 있다". <strong>법안 진행은 막지 않겠다(거부권 미행사)</strong> → 의회 만장일치 통과 법안이 서명 없이 확정될 전망(게시글 해석).</li>
+          <li>동일 게시글 계열 참고: 미국 정부의 대중국 AI 컴퓨팅 규제로 <strong>2027-02-17까지 제3국 데이터센터의 중국 기업 AI 컴퓨팅 공급에 승인 필요</strong>, 동남아·브라질향 AI 서버 수출 허가 의무화. 중국 기업은 비중국계 중개·한국·일본 내 위장회사까지 검토 — 삼성 <a href="https://t.me/Samsung_Global_AI_SW/5383" target="_blank" rel="noopener noreferrer">5383</a>(12-21 12:58).</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">Reuters</span> <a href="https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/" target="_blank" rel="noopener noreferrer">https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/</a></li>
+          <li><span class="src-name">Truth Social</span> <a href="https://truthsocial.com/@realDonaldTrump/117860386332225859" target="_blank" rel="noopener noreferrer">https://truthsocial.com/@realDonaldTrump/117860386332225859</a></li>
+        </ul>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        법안의 실효 강도는 행정부·상무부 <strong>시행규칙(허용 성능 기준, 동맹국 150일 협상, 원격 접근 규정)</strong>에 달려 있다. 매체·애널리스트 평가는 엇갈림: RBC "MATCH는 관리 가능 — ASML 최악의 경우 중국 매출 절반·전사 약 10% 영향, 미국 장비 업체는 상대적 수혜, WFE 2~3년 두 자릿수 성장"(<a href="https://t.me/bornlupin/21733" target="_blank" rel="noopener noreferrer">21733</a>), Etron 회장 "단기 악재·장기 호재, 영향 6개월~1년, <strong>2027년 상반기 집중</strong>, DRAM 부족 2029년까지"(<a href="https://t.me/bornlupin/21738" target="_blank" rel="noopener noreferrer">21738</a>). 우리 메모리 수요 관점에서는 (i) 동남아 데이터센터의 중국향 수요 차단(단기 부정), (ii) 중국의 자체 생산 가속(중장기 중국 장비·메모리 경쟁 심화)이 동시 변수.
+      </div>
+    </article>
+
+    <!-- NEWS 10 -->
+    <article class="news-card" id="news-10" data-primary="official" data-tags="official press">
+      <div class="news-top">
+        <span class="news-num">NEWS 10</span>
+        <span class="badge badge-official">공식 확인</span>
+        <span class="badge badge-press">언론 보도</span>
+      </div>
+      <h3 class="news-title">12월 1~20일 수출 사상 최대…반도체 393억 달러(+237.3%), D램·SSD 단가 역대 최고</h3>
+      <dl class="news-meta">
+        <dt>게시일(KST)</dt>
+        <dd>① 2026-12-21 09:04 (루팡 <span class="mono">21699</span>, 속보 <span class="mono">21698</span> 09:02) ② 2026-12-21 11:50 (루팡 <span class="mono">21702</span>)</dd>
+        <dt>사건 발생일</dt>
+        <dd>2026-12-21 관세청 발표(12월 1~20일 통관 잠정치)</dd>
+        <dt>채널 / 게시글</dt>
+        <dd>루팡 <a href="https://t.me/bornlupin/21699" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21699</a> · <a href="https://t.me/bornlupin/21702" target="_blank" rel="noopener noreferrer">https://t.me/bornlupin/21702</a> (단신 <a href="https://t.me/bornlupin/21701" target="_blank" rel="noopener noreferrer">21701</a> 10:30, Bloomberg 요약 <a href="https://t.me/bornlupin/21710" target="_blank" rel="noopener noreferrer">21710</a> 14:30)</dd>
+        <dt>정보 성격</dt>
+        <dd><span class="badge badge-official">공식 확인</span> (관세청) / 단가·품목별 TRASS 수치는 루팡 게시글 내 인용 자료 <strong>[언론 보도·채널 인용]</strong></dd>
+      </dl>
+      <div class="news-body">
+        <h4>핵심 사실</h4>
+        <ul>
+          <li>수출 <strong>789억 달러(+83.5% YoY)</strong>, 1~20일 기준 역대 최대(직전 기록 774억 달러, 한 달 만에 경신). 일평균 <strong>50.9억 달러(+95.4%)</strong>, 수입 501억 달러(+27.8%), 무역수지 <strong>288억 달러 흑자</strong>. 연누적 수출 1조 1,306억 달러(+65.6%).</li>
+          <li><strong>반도체 393억 달러(+237.3%)</strong>, 전체의 <strong>49.8%(+22.7%p)</strong> — 1~20일 기준 역대 최대. 컴퓨터 주변기기 +382.2%, 대만 +161.2%, 중국 +129.2%, 미국 +109.3%. <strong>반도체 제조장비 수입 +19.7%</strong>.</li>
+          <li>TRASS(12/20 기준 누적): <strong>D램(모듈 포함) $24,352mn(+425% YoY, +4% MoM)</strong>, 낸드 $2,477mn(+292%), <strong>SSD $5,545mn(+492%, +62% MoM)</strong>, <strong>MCP(HBM) $7,778mn(+205%)</strong>. 수출단가: D램(모듈 포함) <strong>$84,269/kg(+372% YoY)</strong>, SSD <strong>$28,608/kg(+374%)</strong>, MCP(HBM) <strong>$99,752/kg(+122%)</strong> — 수출금액·단가 모두 사상 최고.</li>
+        </ul>
+        <h4>외부 원출처</h4>
+        <ul class="source-list">
+          <li><span class="src-name">연합뉴스</span> <a href="https://en.yna.co.kr/view/AEN20261221001851320" target="_blank" rel="noopener noreferrer">https://en.yna.co.kr/view/AEN20261221001851320</a></li>
+          <li><span class="src-name">머니투데이</span> <a href="https://www.mt.co.kr/economy/2026/12/21/2026122108302544830" target="_blank" rel="noopener noreferrer">https://www.mt.co.kr/economy/2026/12/21/2026122108302544830</a></li>
+          <li><span class="src-name">헤럴드경제</span> <a href="https://biz.heraldcorp.com/article/10975454" target="_blank" rel="noopener noreferrer">https://biz.heraldcorp.com/article/10975454</a></li>
+          <li><span class="src-name">Bloomberg</span> <a href="https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand" target="_blank" rel="noopener noreferrer">https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand</a></li>
+        </ul>
+      </div>
+      <div class="news-insight">
+        <strong class="insight-label">투자 관점</strong><br>
+        금액 증가의 상당 부분이 <strong>가격(kg당 단가 +370%대)</strong>에서 나온다. HBM·D램 고정거래가 상승이 수출 단가에 반영되는 국면이며, 12월 말·1월 1일 수출(1월 초 발표)에서 이 흐름이 유지되는지가 1차 확인 지표.
+      </div>
+    </article>
+
+  </div>
+  <div class="empty-state" id="newsEmpty">
+    선택한 정보 성격에 해당하는 뉴스가 없습니다. 다른 필터를 선택하거나 <button type="button" class="btn" onclick="document.querySelector('.filter-chip[data-filter=all]').click()">전체 보기</button>를 눌러 주세요.
+  </div>
+</section>
+
+<!-- ============ SECTION 3 ============ -->
+<section class="section" id="sec-themes">
+  <div class="section-head">
+    <div class="section-kicker">03 · INVESTMENT THEMES</div>
+    <h2 class="section-title">통합 투자 테마 및 심층 인사이트</h2>
+    <p class="section-desc">인과 체인·차별화 포인트·확인할 KPI를 테마별로 정리했습니다. 마지막에 숫자 중복 집계 방지 체크리스트가 있습니다.</p>
+  </div>
+
+  <!-- THEME 1 -->
+  <article class="theme-card" id="theme-1">
+    <div class="theme-badge"><span class="n">1</span> THEME 01</div>
+    <h3 class="theme-title">"AI 인프라 자금조달의 축이 공급자 금융(보증·리스)으로 이동 — 수요는 확실하나 위험 부담 주체가 취약해지는 구조"</h3>
+
+    <div class="chain-label">인과 체인</div>
+<pre class="chain">OpenAI 등 AI랩의 다년 컴퓨팅 약정(오라클 $300B, MS $281B, AWS $138B, SB Energy $430B/20년)
+        │  연도별 지급액은 2027년 ≥$90B, 2028년 $120~160B (The Information 추산)
+        ▼
+매출($50B 연환산, 정체) &lt;&lt; 약정 지급액 → 2027년 지급액이 매출 목표($105B)의 ~86%
+        │  → IPO(이르면 2027년 봄)·추가 조달 필요, $20B 라운드 중 $11B만 확보
+        ▼
+데이터센터 개발사(스폰서·네오클라우드)가 먼저 자금 조달에 막힘
+   · SB Energy: IPO($50~70억) 보류, 90% 부채·10% 자체자본, $176B 프로젝트 CapEx
+   · Nscale: Monarch 공사 중단, 2027년 2월까지 $31~32.5B 조달 필요, 엔비디아 신용지원 미서명
+   · Firmus: IPO 철회(게시글 언급)
+        │  → 은행·채권자는 '임차인 신용'(OpenAI는 투자등급 아님) 대신 보증을 요구
+        ▼
+공급자(엔비디아)가 잔존가치 보증($105B, 4.25GW)·지분($1.5B+$1.5B forward) 부담
+        │  → 엔비디아 자체 신용도 압박: S&amp;P AA→AA-, CDS +147bp, "신용지원 확대 시 등급 하향" 조건
+        ▼
+엔비디아의 해법: 판매 → '소유권 유지·임대'(반복매출). 클라우드 선투자 부담↓, 엔비디아가 가동률·진부화 위험 인수</pre>
+
+    <div class="chain-label">차별화 포인트</div>
+    <ol class="point-list">
+      <li><strong>"누가 위험을 지는가"를 계약별로 분해하면, 위험이 메모리 업체가 아니라 AI랩·스폰서·엔비디아·채권자에게 집중되어 있다.</strong>
+        <ul>
+          <li>SB Energy 오하이오: 20년 리스, <strong>부채 90%</strong> 목표, 17개 건물 × 건물당 $8~9B, 총 $176B. 자기자본 10%를 IPO(<strong>Bloomberg 재전송 기준 $5~7B 모집 목표</strong>)로 채우려던 계획이 멈춤 → <strong>2027년 1분기 프로젝트 부채 발행이 사실상 시험대</strong>(S-1/A 기준 2026-09-30 비제한 현금 $9.97억, 총 부채 $46억, 누적결손 $25.1억; Bloomberg 재전송).</li>
+          <li>엔비디아 보증: <strong>최대 $105B(4.25GW × GW당 $247.06억, 총 보상 상한 $105B)</strong>. 단, ① <strong>임차인 파산·시정되지 않은 금전 채무불이행 때만</strong>, ② <strong>20년간 감액</strong>, ③ <strong>준공·자금조달이 전제</strong>, ④ <strong>OpenAI가 투자등급이 되면 자동 종료</strong>, ⑤ 나머지 3.78GW는 <strong>엔비디아 재량 옵션</strong>. "보증이 있어 안심"이 아니라 <strong>조건부·감액·종료 가능</strong>한 보증이다.</li>
+          <li>Nscale: 앤트로픽 "최대 $44.6B·6년" 계약은 <strong>인도 지연 시 분기(tranche)별 해지 가능</strong>. 필요자금 $31~32.5B 중 GPU가 $21~22B.</li>
+        </ul>
+      </li>
+      <li><strong>엔비디아의 신용등급 강등은 '공급자 금융의 한계선'을 드러냈다.</strong> S&amp;P는 엔비디아가 파트너·고객에 공격적 신용지원을 해 조정 부채/EBITDA가 1.5x를 넘으면 추가 강등하겠다고 명시했다. 엔비디아가 SB Energy·Nscale 등에 보증을 더 늘리려면 자기 신용도·조달비용과 맞바꿔야 한다. 이는 네오클라우드의 조달 금리(메리츠: 현재 7%대; <strong>금리 10% 이상 또는 블랙웰 임대료 25% 이상 하락 시 적자 전환 위험</strong>)에 직접 전이된다.</li>
+      <li><strong>엔비디아의 '임대 전환'은 반도체 수요에 양면적이다.</strong>
+        <ul>
+          <li>긍정: 고객 초기 자본 부담↓ → 수출통제 우려가 있는 지역(중동·동남아 등)에서도 Vera Rubin 200 배치 가능, GPU 가동률 상승.</li>
+          <li>부정/유의: 엔비디아가 <strong>가동률·임대료 하락·진부화</strong>를 부담(대차대조표에 GPU가 남음). 판매 시점 인식에서 <strong>리스·렌탈 인식</strong>으로 옮겨가면 "출하=매출" 구조가 완화되고, 회수 기간이 길어져 <strong>GPU 세대교체(매년 신제품) 리스크</strong>가 엔비디아로 귀속된다. 블룸버그 인용 제안($5/hr 선취)은 성사 시 클라우드의 시간당 원가 구조를 바꿔 <strong>중소 네오클라우드의 자금조달 부담을 낮추는 대신, 엔비디아가 사실상 최대 GPU 임대사업자</strong>가 됨을 의미한다.</li>
+        </ul>
+      </li>
+      <li><strong>반도체 수요로의 연결</strong>: 2027년 메모리 발주는 계약(LTA 7년·선수금·take-or-pay)으로 이미 상당 부분 고정. 그러나 <strong>2028년 이후 발주·증설 전제인 90% 부채 조달과 IPO 자금</strong>이 막히면 ① 오하이오 1단계(2028년 목표) 지연, ② 네오클라우드 2군 프로젝트 취소·자산 매각·통합이 현실화된다. 메모리 업체의 2027년은 안전, 2028년 물량의 '질'은 금융 시장에 달려 있다.</li>
+    </ol>
+
+    <div class="kpi-watch"><strong>확인할 KPI</strong> — SB Energy S-1 철회/수정 및 프로젝트 부채 발행, OpenAI IPO/S-1 진행, Nscale 2월 자금조달·엔비디아 신용지원 서명, 엔비디아 CDS·S&amp;P 전망, 엔비디아의 임대 계약 공시·회계 처리, 네오클라우드 조달금리·CDS(코어위브 등).</div>
+  </article>
+
+  <!-- THEME 2 -->
+  <article class="theme-card" id="theme-2">
+    <div class="theme-badge"><span class="n">2</span> THEME 02</div>
+    <h3 class="theme-title">"계약 총액 ≠ CapEx ≠ 설치 — 2027년 '금융 클로징·전력·인허가'가 메모리 실현 시점을 좌우"</h3>
+
+    <div class="chain-label">인과 체인</div>
+<pre class="chain">계약(backlog)은 확정적: 메모리 LTA 7년, 마이크론 RPO $172B·선수금 $26.7B, OpenAI $750B/2030 계획
+        │  그러나 계약 총액·연도 지급액·실제 CapEx·GPU 설치·가동은 서로 다른 시점에 인식됨
+        ▼
+① 자금 클로징 시차: Nscale(2027-02), SB Energy(1Q27), OpenAI IPO(봄 2027)
+② 건설·인허가 시차: 오하이오 습지 허가 1/29로 37일 연기, 2028~2032년 단계 개시
+③ 전력 시차: PJM 전력 공백 최대 16.3GW(2027 여름 정전 위험), 8GW-IT에 총(그로스) 약 10GW 필요
+④ 공급 시차: 엔비디아 Vera Rubin '전량 생산' 중이나 HBM4E 실질 대량 양산은 Rubin Ultra(2027 하반기)
+        ▼
+메모리 매출 인식: 2027년은 LTA·선수금으로 방어, 2028년 물량은 신규 팹(삼성 P5·마이크론 아이다호·SK 용인)과 금융 여건에 의존</pre>
+
+    <div class="chain-label">차별화 포인트</div>
+    <ol class="point-list">
+      <li><strong>숫자를 층위별로 분리해야 한다(중복 집계 금지).</strong> 대표 사례:
+        <ul>
+          <li><strong>OpenAI-SB Energy</strong>: 20년 임대료 총액 <strong>$430B</strong> ↔ SB Energy 프로젝트 CapEx <strong>$176B</strong> ↔ 건물당 CapEx $8~9B(17동) ↔ 엔비디아 보증 한도 <strong>$105B</strong>. 서로 더하거나 대체할 수 없다.</li>
+          <li><strong>SpaceX</strong>: NYT "2027년 $250B 구매 전망"(추정) ↔ 2026-09-30 공시 2027년 취소불가 약정 <strong>$25.6B</strong> ↔ 11-20 <strong>$44B 노트</strong>(GPU 구매 자금) ↔ 12-01 <strong>최대 $51.3B 리스</strong>. $44B(자금조달)와 $51.3B(장비가치)는 별개이며 합산은 '칩 주문'이 아니다.</li>
+          <li><strong>OpenAI 컴퓨팅 지급</strong>: 2027년 <strong>≥$90B</strong>는 The Information <strong>추산</strong>이며, 공급사 계약 총액(오라클 $300B 등)은 5년 이상 누적액. 2027년 실제 지급은 오라클 $25B, 코어위브 ~$4B, 세레브라스 &lt;$7B 등으로 나뉜다.</li>
+          <li><strong>Nscale</strong>: $44.6B는 "최대·6년" 계약, $31~32.5B는 프로젝트 투자 소요(건물·전력 $10~10.5B + GPU $21~22B) — 계약 규모와 CapEx가 다르다.</li>
+          <li><strong>Nvidia 보증 $105B</strong>: 실제 지출이 아니라 <strong>조건부 잔존가치 보증</strong>(준공·디폴트 시에만).</li>
+        </ul>
+      </li>
+      <li><strong>설치 시차의 실물 증거가 이미 나왔다.</strong>
+        <ul>
+          <li>스페이스X 머스크: 22만 GB300으로 3.6T 모델을 20일 학습했지만 <strong>병목은 GPU가 아니라 NVLink·이더넷 대역폭</strong>, 랙 전력은 평균 MaxP 50% 상회·피크 90%. 즉 차세대 클러스터에서는 <strong>네트워크(광모듈·스위치·CPO)와 전력·냉각</strong>이 증설 속도를 정한다. 엔비디아가 첫 CPO(공동 패키징 실리콘 포토닉스) 제품 출하·Vera Rubin 전량 생산을 밝힌 것도 같은 맥락(젠슨 황 연말 서한, <a href="https://t.me/bornlupin/21725" target="_blank" rel="noopener noreferrer">21725</a>, CNBC 12-21).</li>
+          <li>전력: PJM 최대 <strong>16.3GW 공백</strong>, 2027년 여름부터 정전 위험 — 독립 시장감시기관은 신규 데이터센터에 <strong>자체 발전설비</strong>를 요구(<a href="https://t.me/bornlupin/21750" target="_blank" rel="noopener noreferrer">21750</a>, 경제일보 12-24). 오하이오 캠퍼스는 8.0GW-IT를 위해 PJM에서 총(그로스) 약 10GW를 끌어와야 함(S-1/A·Bloomberg 재전송). Nscale은 자체 발전(864대 캐터필러 G3520K 엔진)·폐쇄루프 냉각으로 그리드 의존을 없앰. 미 에너지부는 중국·러시아산 <strong>변압기·전력망 부품 수입금지 규정</strong>을 제안(<a href="https://t.me/bornlupin/21751" target="_blank" rel="noopener noreferrer">21751</a>, Bloomberg 12-24) → 변압기 수급·Time-to-Power가 추가로 길어질 수 있음.</li>
+          <li>인허가: 오하이오 환경·습지 허가가 <strong>2027-01-29</strong>로 연기(37일). 설비는 있어도 <strong>준공 전에는 보증·임대 수익이 시작되지 않음</strong>(S-1/A: 리스 개시는 2028~2032년 단계적, 2026-09-30 기준 관련 리스는 아직 개시 전).</li>
+        </ul>
+      </li>
+      <li><strong>2027년 상반기를 가르는 3개 날짜</strong>: (i) <strong>2027년 2월</strong> — Nscale 자금조달 마감(2027-02-17 제3국 데이터센터 대중국 컴퓨팅 규제 시행과 겹침), (ii) <strong>2027년 1분기</strong> — SB Energy IPO 재개 또는 프로젝트 부채 발행 여부, (iii) <strong>2027년 봄</strong> — OpenAI IPO. 셋 중 둘 이상이 지연되면 2028년 하이퍼스케일 증설의 일부가 2029년으로 이연될 수 있다.</li>
+      <li><strong>수정 정책 변수의 전이 경로</strong>: 수출통제현대화법 + 제3국 데이터센터 규제(2027-02-17)는 <strong>동남아 데이터센터의 중국향 수요(동남아 AI 용량의 약 60%가 중국 기업 사용 추정, 삼성 <a href="https://t.me/Samsung_Global_AI_SW/5383" target="_blank" rel="noopener noreferrer">5383</a>)</strong>를 차단한다. 단기적으로는 중국향 서버·GPU 수요 감소(부정)이지만, 중국 기업이 한국·일본 내 위장 법인까지 검토한다는 점(같은 글)은 국내 데이터센터·거래업체의 <strong>컴플라이언스 리스크</strong>로, 우리 기업 대상 KYC·고객 검증 비용을 키울 수 있다.</li>
+    </ol>
+
+    <div class="kpi-watch"><strong>확인할 KPI</strong> — 오하이오 습지 허가(1/29)·PJM 2027 여름 수급, DOE 변압기 규정, SB Energy/OpenAI/Nscale 자금 클로징, 엔비디아 Vera Rubin/Rubin Ultra·CPO 출하, 2월 17일 美 규제 시행, 중국 희토류 보복 움직임.</div>
+  </article>
+
+  <!-- THEME 3 -->
+  <article class="theme-card" id="theme-3">
+    <div class="theme-badge"><span class="n">3</span> THEME 03</div>
+    <h3 class="theme-title">"AI 랩의 실수요는 '에이전트 추론 폭발'로 이미 토큰·메모리 구조를 바꾸는 중 — 단, 수익화 증명이 전제"</h3>
+
+    <div class="chain-label">인과 체인</div>
+<pre class="chain">GPT-6.3 Astra·Opus 5.6 등 프론티어 모델 확산 + 에이전트(다중 에이전트) 상용화
+   · OpenAI: 1주일간 7월 챗GPT 전체 TPM에 맞먹는 TPM 추가 (티보 소티오, 12-21)
+   · 앤트로픽: 연구원 1인당 일평균 AI 에이전트 지출 $197(1월) → $23,000(11월 중앙값, 약 100배), 상위 10% $252,000
+             R&amp;D 업무 중 'AI가 주도(AL4)' 비중 2월 &lt;1% → 8월 26% → 11월 말 51%
+   · METR: 앤트로픽 내부 평가에 API 가격 기준 약 $1억 상당 토큰 사용, 한 주간 수십만 에이전트 그룹이 수조 토큰 소비
+        ▼
+토큰 소비 ↑ → 추론(Inference) 컴퓨팅 ↑ → 서버 D램·HBM(KV캐시·가중치)·eSSD(컨텍스트·스토리지) ↑
+   · 메리츠증권 추정: 메모리 수요 배수 훈련 3.6x · 추론 2x · 에이전틱 AI 30x
+   · 1GW AI DC당 메모리 투자비 약 $100억 (전체 투자비의 약 10%)
+   · HBM 웨이퍼 소모: HBM3E 약 3배, HBM4E 4배, HBM5 5배 이상 → 범용 D램 생산 잠식
+        ▼
+가격·수출 데이터로 이미 확인: D램 $24.35B(+425% YoY)·단가 +372%, SSD $5.55B(+492%)·단가 +374%, MCP(HBM) $7.78B(+205%)·단가 +122%
+        ▼
+단, 상쇄 요인: 커널·알고리즘 최적화(소프트웨어 효율) + 고객 수익화(ARR)·IPO 자금</pre>
+
+    <div class="chain-label">차별화 포인트</div>
+    <ol class="point-list">
+      <li><strong>수요의 질이 '훈련'에서 '추론·에이전트'로 이동하고 있다.</strong> 앤트로픽 내부 지표(연구원 1인당 에이전트 지출 100배, AL4 비중 51%, 직원 수 대비 약 10배 규모 에이전트 조직)는 <strong>추론 컴퓨팅이 내부 생산요소로 고착</strong>됐음을 보여준다. 이는 훈련 클러스터(일시적)보다 <strong>지속적·상시 부하</strong>여서 HBM·서버 D램 수요의 변동성을 낮춘다. 다만 이 수치는 앤트로픽 자체 공개 지표(게시글 <a href="https://t.me/Samsung_Global_AI_SW/5406" target="_blank" rel="noopener noreferrer">5406</a>·<a href="https://t.me/Samsung_Global_AI_SW/5397" target="_blank" rel="noopener noreferrer">5397</a>, Anthropic <span class="mono">ai-changing-ai-research</span>)이고, 앤트로픽 내부 지출은 <strong>API 정가 환산 기준</strong>이라 실제 현금 지출과 다르다([채널·회사 지표 해석]).</li>
+      <li><strong>제품 사양 자체가 '알고리즘 효율↑ → HBM 큐브 수요↑'로 바뀌었다.</strong> SK하이닉스는 고객 수요가 12단 48GB에서 <strong>8단 32GB HBM4E</strong>로 이동했다고 공식 발표했다. 통상 '단수↓=수요↓'로 오해하기 쉽지만, 회사 설명은 <strong>AI 알고리즘 발전으로 시스템 아키텍처 효율이 높아져 HBM 큐브(개별 패키지) 수요가 급증</strong>했다는 것이다. 같은 방향의 증거: SK하이닉스는 1c 32Gb·12nm 베이스 다이·MR-MUF로 성능과 양산성을 동시에 확보했고, 커스텀 HBM을 추진. 즉 HBM 수요는 <strong>비트(용량)뿐 아니라 '패키지 개수'와 '베이스 다이 로직 첨단화'</strong>로 확대된다.</li>
+      <li><strong>수익화는 검증됐지만 '현금'은 아직이다.</strong> 제프리스(12-23): Opus 5.6은 작업당 비용 <strong>$1.44</strong>(Opus 5.5 최대 추론 $12.22)로 <strong>약 88% 절감</strong>, 10월 한 달 순증 ARR <strong>$100억 이상</strong>. 메리츠는 앤트로픽 ARR 2026년 약 $900억 → 2027년 컨센서스 $1,200억~$2,000억을 제시하지만, OpenAI는 연환산 매출이 <strong>$500억에서 정체</strong> 중이고, 앤트로픽 S-1 기준 2026년 1월 2주간 고객 지출은 직전 2주 대비 약 20% 감소했다(<a href="https://t.me/bornlupin/21742" target="_blank" rel="noopener noreferrer">21742</a>). <strong>낮아진 추론 단가(작업당 비용 -88%)는 고객 유입에는 긍정적이지만, 같은 매출을 만드는 데 필요한 토큰·컴퓨팅의 '단가'를 낮춰</strong> 하드웨어 수요의 총액을 결정하는 핵심 변수다.</li>
+      <li><strong>효율화가 수요를 상쇄할 수 있는지 — 반대 증거도 있다.</strong> 삼성 채널 <a href="https://t.me/Samsung_Global_AI_SW/5386" target="_blank" rel="noopener noreferrer">5386</a>(OpenAI Voyager/GPT-Ada): 코드·커널 최적화로 동일 트래픽에 필요한 하드웨어 비용을 최대 <strong>72% 절감</strong>(Kimi K3.1-Pro 최적화), GPT-6.3 Astra 추론 처리량 30% 이상 개선, 최적화된 GB300이 특정 추론 속도에서 공개 Vera Rubin의 가성비를 상회. 반면 같은 글은 이런 최적화가 <strong>AI 인프라 자체의 성능을 개선해 자기강화 사이클을 가속</strong>한다고 분석한다(시뮬레이션·벤치마크 기반 수치, 실환경 검증 필요). <strong>결론</strong>: 단위당 비용은 내려가도, 에이전트·에이전트 간 상호작용이 만드는 토큰량이 더 빠르게 늘면 메모리 수요는 순증이다. 2026년 12월의 실제 수출 단가(+370%대)는 아직 후자가 우세함을 보여준다.</li>
+      <li><strong>메모리 업체의 실적 가시성은 계약 구조에서 나온다.</strong> 마이크론 RPO <strong>$172B</strong>(1/4은 12개월 내), 계약부채 <strong>$26.7B</strong>(1분기 유입 $13.8B), take-or-pay·신용장 $6.65B. LTA 7년. 이는 "가격 상승 → 고객 이탈" 위험을 줄이는 대신, <strong>고객(빅테크)의 자금조달 리스크를 메모리 업체가 2028년까지 선수금·약정으로 선반영</strong>한 것이다. 2027년은 LTA·선수금으로 방어되지만, <strong>2028년 물량의 재협상 리스크</strong>는 고객의 자금 사정(테마 1)과 연동된다.</li>
+    </ol>
+
+    <div class="callout warn" style="margin-top:14px"><strong>주의</strong> — 메리츠의 '에이전틱 AI 메모리 수요 30배·1GW당 $100억'은 증권사 추정이며([언론 보도]), OpenAI·앤트로픽의 TPM·에이전트 지출 수치는 회사 자체 발표(API 정가 환산 포함)다.</div>
+
+    <div class="kpi-watch"><strong>확인할 KPI</strong> — OpenAI TPM 통계·그래프 공개(티보 예고), 앤트로픽 ARR·순증 ARR, OpenRouter 모델별 지출 점유율(Opus 5.5 21.0% vs GPT-6.3 Astra 7.4%, <a href="https://t.me/Samsung_Global_AI_SW/5393" target="_blank" rel="noopener noreferrer">5393</a>), HBM4E 8단/12단 인증·출하, D램·SSD kg당 수출단가, Micron RPO·선수금(다음 분기), 2027 HBM 가격 협상 결과.</div>
+  </article>
+
+  <!-- CHECKLIST -->
+  <h3 class="sub-head" id="checklist">숫자 중복 집계·오해 방지 체크리스트 (본 보고서 사용 규칙)</h3>
+  <div class="table-scroll">
+    <table class="data">
+      <thead>
+        <tr>
+          <th scope="col">항목</th>
+          <th scope="col">올바른 해석</th>
+          <th scope="col">금지되는 해석</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>OpenAI $430B (SB Energy)</strong></td><td>20년 <strong>임대료 총액</strong></td><td>CapEx·칩 구매액</td></tr>
+        <tr><td><strong>SB Energy $176B</strong></td><td>계약 프로젝트의 <strong>약 6년 CapEx</strong></td><td>OpenAI와의 계약 규모</td></tr>
+        <tr><td><strong>OpenAI 2027 컴퓨팅 $90B</strong></td><td>The Information <strong>추산</strong>(비공식)</td><td>OpenAI 공식 지급액·확정 발주</td></tr>
+        <tr><td><strong>오라클 $300B / 2027년 $25B</strong></td><td>5년 누적 계약 / 2027년 지급</td><td>2027년 매출·칩 발주</td></tr>
+        <tr><td><strong>SpaceX $250B (NYT)</strong></td><td>익명 1명 기반 2027 <strong>구매 전망</strong></td><td>확정 주문</td></tr>
+        <tr><td><strong>SpaceX $44B 노트 + $51.3B 리스</strong></td><td>GPU 구매 자금조달 / 장비가치 리스(별개)</td><td>합산한 "칩 주문"</td></tr>
+        <tr><td><strong>엔비디아 $105B 보증</strong></td><td>조건부 <strong>잔존가치 보증</strong>(4.25GW, 상한 $105B)</td><td>엔비디아의 현금 지출·대출</td></tr>
+        <tr><td><strong>Nscale $44.6B</strong></td><td>"최대" 6년 계약, 해지 조건부</td><td>확정 매출</td></tr>
+        <tr><td><strong>HBM4E 8단</strong></td><td>32Gb 다이 8개, 고객 수요 변화에 따른 <strong>조기 양산</strong></td><td>HBM 수요 감소 신호</td></tr>
+        <tr><td><strong>DRAM 수출 $24.35B(+425%)</strong></td><td>금액 = 물량 × 단가, 단가 +372%가 대부분</td><td>순수 물량 +425%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ SECTION 4 ============ -->
+<section class="section" id="sec-products">
+  <div class="section-head">
+    <div class="section-kicker">04 · PRODUCT IMPACT</div>
+    <h2 class="section-title">반도체 품목별 영향 분석</h2>
+    <p class="section-desc">HBM · Server DRAM · Enterprise SSD의 수요 방향, 실현 시점, 근거, 리스크, 확인할 KPI.</p>
+  </div>
+
+  <div class="table-scroll">
+    <table class="data impact-table">
+      <thead>
+        <tr>
+          <th scope="col">품목</th>
+          <th scope="col">수요 방향</th>
+          <th scope="col">실현 시점</th>
+          <th scope="col">근거 (채널·일자·링크)</th>
+          <th scope="col">리스크</th>
+          <th scope="col">확인할 KPI</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="prod-name">HBM</span><span class="prod-sub">High Bandwidth Memory</span></td>
+          <td data-label="수요 방향"><strong>구조적 강세 (수요 &gt; 공급)</strong>. 2027년 시장 약 $2,000억(전년 대비 3배) 전망. 제품 믹스: 12단 48GB → <strong>8단 32GB HBM4E</strong> 중심, 커스텀 HBM 확대.</td>
+          <td data-label="실현 시점">① SK하이닉스 HBM4E 8단 <strong>조기 양산 개시 2026-12-27</strong>(인증용 물량) ② 실질 대량 양산은 고객 신제품·<strong>Rubin Ultra(이르면 2027 하반기, Omdia)</strong> ③ 2027년 HBM 물량·가격 협상은 이미 완료(KB증권, 12-21)</td>
+          <td data-label="근거">루팡 <a href="https://t.me/bornlupin/21769" target="_blank" rel="noopener noreferrer">21769</a>(12-27, SK하이닉스 공식); KB증권 <a href="https://t.me/bornlupin/21693" target="_blank" rel="noopener noreferrer">21693</a>(12-21, 마이크론 2027 HBM ~$2,000억·HBM4E 샘플); 메리츠 <a href="https://t.me/bornlupin/21736" target="_blank" rel="noopener noreferrer">21736</a>(12-23, 에이전틱 AI 메모리 수요 30배·1GW당 $100억); HBM 웨이퍼 소모 3~5배(KB)</td>
+          <td data-label="리스크">① 고객 자금조달·IPO 지연 → 2028년 설치 지연(Nscale·SB Energy·OpenAI) ② 소프트웨어 커널 최적화(하드웨어 비용 최대 -72%)·알고리즘 효율로 탑재량 변화 ③ 삼성 HBM4E 2027 상반기 양산 진입 → 경쟁 심화 ④ 엔비디아 S&amp;P 강등·수출통제로 고객 심리 위축</td>
+          <td data-label="확인할 KPI">HBM4E 8단/12단 고객 인증·출하, MCP(HBM) 수출금액·단가($99,752/kg, +122%), HBM 계약가, SK하이닉스·삼성 4Q HBM 실적·재고, Vera Rubin/Rubin Ultra 출하 일정</td>
+        </tr>
+        <tr>
+          <td><span class="prod-name">Server DRAM</span><span class="prod-sub">서버용 D램</span></td>
+          <td data-label="수요 방향"><strong>강한 타이트(공급 부족)</strong>. HBM 증설이 범용 D램 웨이퍼를 잠식(HBM4E 4배·HBM5 5배 이상) → 2028년 공급 충족률 &lt;70%, 부족 2028~2029년까지.</td>
+          <td data-label="실현 시점">① 이미 2026년 12월 가격 급등 반영(D램 수출단가 +372% YoY, 모듈 제외 +385%) ② 2027년 1~2월 계약가 추가 인상(애플 DRAM 신규 계약가 +40~50% 예상, 메리츠) ③ <strong>LTA 7년</strong>으로 2027~2033년 물량 선점</td>
+          <td data-label="근거">루팡 <a href="https://t.me/bornlupin/21699" target="_blank" rel="noopener noreferrer">21699</a>·<a href="https://t.me/bornlupin/21702" target="_blank" rel="noopener noreferrer">21702</a>(12-21, 관세청·TRASS); <a href="https://t.me/bornlupin/21740" target="_blank" rel="noopener noreferrer">21740</a>(12-23, LTA 5→7년·마이크론 RPO $172B); KB <a href="https://t.me/bornlupin/21693" target="_blank" rel="noopener noreferrer">21693</a>(마이크론 2027~28 데이터센터 D램 수요 상향, 2028년 물량 절반 계약); 메리츠 <a href="https://t.me/bornlupin/21736" target="_blank" rel="noopener noreferrer">21736</a>; KB "2028년 공급 충족률 70% 미만"</td>
+          <td data-label="리스크">① 중국·동남아 데이터센터 규제(2027-02-17 승인 요건)로 중국향 수요 차단, 중국 기업 위장법인 이슈 ② PC·스마트폰 수요 위축(스마트폰 2026 -16%·2027 -7%, 메리츠) ③ 11~12월 비수기 현물가 조정(메리츠 "일시적"), 일부 재고 매각 ④ 고객 자금난 시 2028년 LTA·선수금 재협상</td>
+          <td data-label="확인할 KPI">관세청 D램 월별 수출금액·kg당 단가, D램 고정거래가, 1월 4Q 실적(삼성·SK·마이크론) 선수금·재고, LTA 기간·고객 수, 2028년 공급 충족률, 중국향 매출 비중</td>
+        </tr>
+        <tr>
+          <td><span class="prod-name">Enterprise SSD</span><span class="prod-sub">기업용 SSD</span></td>
+          <td data-label="수요 방향"><strong>강세(2027년 하반기 재차 호황)</strong>. AI 데이터센터용 SSD가 낸드 매출의 약 80%, SSD 영업이익률은 PC·모바일용 낸드의 1.3~1.5배. eSSD 수요는 <strong>2027년 2분기 이후 대규모 증가</strong>.</td>
+          <td data-label="실현 시점">① 2026년 12월 이미 SSD 수출 +492% YoY·단가 +374% YoY ② ADATA: 단기(1H27) 수급 균형 후 <strong>2027년 하반기 정점</strong> ③ KB: 2027~28 낸드도 타이트한 수급</td>
+          <td data-label="근거">루팡 <a href="https://t.me/bornlupin/21702" target="_blank" rel="noopener noreferrer">21702</a>(12-21, SSD $5,545mn·+62% MoM, 단가 $28,608/kg); KB <a href="https://t.me/bornlupin/21693" target="_blank" rel="noopener noreferrer">21693</a>(12-21); ADATA <a href="https://t.me/bornlupin/21765" target="_blank" rel="noopener noreferrer">21765</a>(12-26, 工商時報); 메리츠 <a href="https://t.me/bornlupin/21736" target="_blank" rel="noopener noreferrer">21736</a>(에이전트 AI 30배)</td>
+          <td data-label="리스크">① NAND 단기 현물 조정·일부 업체 유동성 확보용 재고 매각(ADATA) ② 소비자용 NAND 가격 하락(3사 영업이익 영향 3~4%로 제한, KB) ③ 2027년 신규 NAND 증설 ④ AI DC 금융 클로징 지연 → eSSD 발주가 2027 하반기로 이연</td>
+          <td data-label="확인할 KPI">SSD 월별 수출금액·단가, NAND 고정거래가·현물가, eSSD(Qual) 발주, NAND 재고일수·가동률, 낸드 증설 일정</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ SECTION 5 ============ -->
+<section class="section" id="sec-monitoring">
+  <div class="section-head">
+    <div class="section-kicker">05 · WHAT TO WATCH</div>
+    <h2 class="section-title">향후 모니터링 포인트</h2>
+    <p class="section-desc">1분기 금융 클로징부터 정책·실적·전력·일정까지 7개 축.</p>
+  </div>
+
+  <div class="monitor-grid">
+    <article class="monitor-card urgent">
+      <span class="monitor-num">01</span>
+      <h3>2027년 1분기 금융 클로징 (최우선)</h3>
+      <ul>
+        <li><strong>Nscale</strong>: 2027년 2월 자금 확보 마감, 엔비디아 460MW 신용지원 서명, 앤트로픽 계약 유지 여부.</li>
+        <li><strong>SB Energy / SoftBank</strong>: IPO 재개 vs S-1 철회·수정, 프로젝트 부채 발행(90% 부채), 엔비디아 $1.5B+$1.5B 지분·선급 조건.</li>
+        <li><strong>OpenAI</strong>: IPO/S-1(이르면 2027년 봄), $20B 라운드 잔여 $9B, 신용한도 $5.2B 확대, 자체 칩(브로드컴 Jalapeño) sale-leaseback.</li>
+        <li>네오클라우드 신용: 코어위브 CDS·조달금리, Firmus IPO 철회 후 행방, Nscale 자산 매각설.</li>
+      </ul>
+    </article>
+
+    <article class="monitor-card">
+      <span class="monitor-num">02</span>
+      <h3>엔비디아·신용 시장</h3>
+      <ul>
+        <li>S&amp;P(부정적 전망) 추가 강등 여부(조정 부채/EBITDA 1.5x 조건), CDS, GPU 임대(수익배분) 계약 공시·회계 처리, $105B 잔존가치 보증 행사 조건.</li>
+      </ul>
+    </article>
+
+    <article class="monitor-card">
+      <span class="monitor-num">03</span>
+      <h3>정책·수출통제</h3>
+      <ul>
+        <li>수출통제현대화법 발효 및 상무부 시행규칙(허용 성능 기준, MATCH 150일 동맹국 협상, AI 원격접근 규제).</li>
+        <li><strong>2027-02-17</strong> 제3국 데이터센터 대중국 AI 컴퓨팅 공급 승인 요건 시행.</li>
+        <li>중국의 희토류 수출 보복 가능성(로이터: 전면 금지 검토), 한국·일본 위장회사 이슈.</li>
+      </ul>
+    </article>
+
+    <article class="monitor-card">
+      <span class="monitor-num">04</span>
+      <h3>메모리 실적·가격</h3>
+      <ul>
+        <li>2027년 1월 4분기 실적(삼성전자·SK하이닉스·마이크론): LTA·선수금·RPO, HBM4E 출하 가이던스.</li>
+        <li>1월 1일 발표되는 12월 수출입(관세청): 반도체 수출·단가 추이.</li>
+        <li>애플 등 빅테크의 1월 실적·CapEx 가이던스(메리츠: 2027년 1월 대규모 투자 계획 공개 예상).</li>
+      </ul>
+    </article>
+
+    <article class="monitor-card">
+      <span class="monitor-num">05</span>
+      <h3>전력·인허가</h3>
+      <ul>
+        <li>PJM 2027년 여름 수급(16.3GW 공백), 오하이오 습지 허가(2027-01-29), DOE 변압기 수입금지 규정, AI DC 자체 발전설비 요구.</li>
+      </ul>
+    </article>
+
+    <article class="monitor-card">
+      <span class="monitor-num">06</span>
+      <h3>AI 수요·효율화</h3>
+      <ul>
+        <li>OpenAI의 TPM 통계·그래프 공개 예고(티보 소티오), OpenRouter 지출 점유율, 앤트로픽 ARR·에이전트 지출, 커널·모델 효율화(GPT-Ada·Kimi K3.1-Pro)가 하드웨어 발주를 상쇄하는지.</li>
+      </ul>
+    </article>
+
+    <article class="monitor-card" style="grid-column: 1 / -1">
+      <span class="monitor-num">07</span>
+      <h3>일정·이벤트</h3>
+      <ul>
+        <li>CES 2027(1월 6일 개막): 젠슨 황의 기술 로드맵·벤더 파이낸싱 설명 예상(메리츠 <a href="https://t.me/bornlupin/21736" target="_blank" rel="noopener noreferrer">21736</a>), 삼성전자 휴머노이드 첫 공개(<a href="https://t.me/bornlupin/21703" target="_blank" rel="noopener noreferrer">21703</a>).</li>
+        <li>1월 초 증시: 미 투자등급 기술기업 신용스프레드·장단기 금리차(하나증권, <a href="https://t.me/bornlupin/21766" target="_blank" rel="noopener noreferrer">21766</a>), BofA "대통령 임기 3년 차 1분기 나스닥 상승 확률 100%" (<a href="https://t.me/bornlupin/21764" target="_blank" rel="noopener noreferrer">21764</a>).</li>
+        <li>미·중 무역 휴전 6개월 연장(2027-07-10까지, <a href="https://t.me/bornlupin/21743" target="_blank" rel="noopener noreferrer">21743</a>), 1월 새 의회(민주당 다수) 출범.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SECTION 6 ============ -->
+<section class="section" id="sec-appendix">
+  <div class="section-head">
+    <div class="section-kicker">06 · APPENDIX</div>
+    <h2 class="section-title">부록</h2>
+    <p class="section-desc">단신 22건, 확인 불가·유의 사항, 산출물 경로. 제목을 눌러 접기/펼치기 할 수 있습니다.</p>
+  </div>
+
+  <details class="appendix" open>
+    <summary>
+      <span>6-1. 상위 10건 외 주목할 단신</span>
+      <span class="badge-count">22건</span>
+    </summary>
+    <div class="appendix-body">
+      <div class="table-scroll">
+        <table class="data table-compact">
+          <thead>
+            <tr>
+              <th scope="col">사안</th>
+              <th scope="col">게시일(KST)</th>
+              <th scope="col">채널/URL</th>
+              <th scope="col">태그</th>
+              <th scope="col">요지</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SK하이닉스, 2027년 AI·반도체 펀드에 <strong>13.4조 원($100억)</strong> 현금 출자 결정</td>
+              <td class="num-col">12-24 08:06 / 10:08</td>
+              <td class="url-cell"><div class="url-list">
+                <a href="https://t.me/bornlupin/21745" target="_blank" rel="noopener noreferrer">루팡 21745</a>
+                <a href="https://t.me/bornlupin/21754" target="_blank" rel="noopener noreferrer">루팡 21754</a>
+              </div></td>
+              <td><span class="badge badge-official">공식 확인</span></td>
+              <td>외부 운용사 펀드 통한 간접투자, 2027년 분기별 납입. DART <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001" target="_blank" rel="noopener noreferrer">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001</a> · Reuters <a href="https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/" target="_blank" rel="noopener noreferrer">https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/</a></td>
+            </tr>
+            <tr>
+              <td>젠슨 황 연말 서한: <strong>Vera Rubin 전량 생산</strong>, 첫 CPO 실리콘 포토닉스 출하, CCO 신설</td>
+              <td class="num-col">12-22 08:44</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21725" target="_blank" rel="noopener noreferrer">루팡 21725</a></td>
+              <td><span class="badge badge-official">공식 확인</span></td>
+              <td>CNBC <a href="https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html" target="_blank" rel="noopener noreferrer">https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html</a></td>
+            </tr>
+            <tr>
+              <td>KB증권: "메모리 품귀 2028년까지, 삼성·SK하이닉스 최선호"</td>
+              <td class="num-col">12-21 08:24</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21693" target="_blank" rel="noopener noreferrer">루팡 21693</a></td>
+              <td><span class="badge badge-press">언론 보도</span> <span class="note">(증권사)</span></td>
+              <td>마이크론 2027 HBM 시장 ~$2,000억, 2028년 물량 절반 계약, 낸드 매출 80% AI DC SSD. 이투데이 <a href="https://www.etoday.co.kr/news/view/2663152" target="_blank" rel="noopener noreferrer">https://www.etoday.co.kr/news/view/2663152</a></td>
+            </tr>
+            <tr>
+              <td>메리츠증권 2027 반도체 전망: AI CapEx 2026 $860B → 2027 $1.2~1.3T → 2028 $1.6~1.7T</td>
+              <td class="num-col">12-23 10:38</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21736" target="_blank" rel="noopener noreferrer">루팡 21736</a></td>
+              <td><span class="badge badge-press">언론 보도</span> <span class="note">(증권사)</span></td>
+              <td>2028 공급 충족률 &lt;70%, LTA 5→7년, 10~15년 지분형 계약 논의, 네오클라우드 조달금리 7%(위험 조건 10%↑·블랙웰 임대료 -25%), SK하이닉스 주주환원 100조↑. YouTube <a href="https://youtu.be/CZoTLTbsaK0" target="_blank" rel="noopener noreferrer">https://youtu.be/CZoTLTbsaK0</a></td>
+            </tr>
+            <tr>
+              <td>JPMorgan 2027 US Equity: AI 인프라 최선호, 하이퍼스케일러 FCF 저점은 2027년</td>
+              <td class="num-col">12-21 08:34</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21694" target="_blank" rel="noopener noreferrer">루팡 21694</a></td>
+              <td><span class="badge badge-press">언론 보도</span> <span class="note">(증권사)</span></td>
+              <td>AVGO $600, MSFT $625, ANET $270, SNPS $600, KLAC $240, DLR $235 등. 전력·가스 파이프라인 확산</td>
+            </tr>
+            <tr>
+              <td>테슬라 자체 팹 <strong>Terafab</strong> 투자 추정 $3B → 최대 $8B(+167%, 8개월)</td>
+              <td class="num-col">12-21 14:42</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21711" target="_blank" rel="noopener noreferrer">루팡 21711</a></td>
+              <td><span class="badge badge-press">언론 보도</span></td>
+              <td>Digitimes <a href="https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&amp;id=0000778853_ZSO7FNIN6KJCZC245715Z" target="_blank" rel="noopener noreferrer">https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&amp;id=0000778853_ZSO7FNIN6KJCZC245715Z</a></td>
+            </tr>
+            <tr>
+              <td>PJM: AI 데이터센터 전력 공백 최대 <strong>16.3GW</strong>, 2027년 여름 정전 위험</td>
+              <td class="num-col">12-24 08:55</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21750" target="_blank" rel="noopener noreferrer">루팡 21750</a></td>
+              <td><span class="badge badge-press">언론 보도</span></td>
+              <td>경제일보 <a href="https://money.udn.com/money/story/5612/9959133" target="_blank" rel="noopener noreferrer">https://money.udn.com/money/story/5612/9959133</a></td>
+            </tr>
+            <tr>
+              <td>ADATA 회장: 2027 DRAM 가격·수요 폭발, <strong>NAND는 하반기 재차 호황</strong></td>
+              <td class="num-col">12-26 20:44</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21765" target="_blank" rel="noopener noreferrer">루팡 21765</a></td>
+              <td><span class="badge badge-press">언론 보도</span></td>
+              <td>eSSD 수요 2027년 2분기 이후 급증. 工商時報 <a href="https://www.ctee.com.tw/news/20261226700570-430201" target="_blank" rel="noopener noreferrer">https://www.ctee.com.tw/news/20261226700570-430201</a></td>
+            </tr>
+            <tr>
+              <td>OpenAI Voyager·GPT-Ada: 커널 최적화로 하드웨어 비용 최대 72% 절감(벤치마크)</td>
+              <td class="num-col">12-21 23:47</td>
+              <td class="url-cell"><a href="https://t.me/Samsung_Global_AI_SW/5386" target="_blank" rel="noopener noreferrer">삼성 5386</a></td>
+              <td><span class="badge badge-official">공식 확인</span></td>
+              <td>OpenAI <a href="https://openai.com/index/voyager" target="_blank" rel="noopener noreferrer">https://openai.com/index/voyager</a></td>
+            </tr>
+            <tr>
+              <td>OpenAI GPT-6.3 Astra 수요: 1주일간 7월 챗GPT 전체 TPM 규모 추가</td>
+              <td class="num-col">12-21 17:06</td>
+              <td class="url-cell"><a href="https://t.me/Samsung_Global_AI_SW/5385" target="_blank" rel="noopener noreferrer">삼성 5385</a></td>
+              <td><span class="badge badge-official">공식 확인</span> <span class="note">(당사자 X)</span></td>
+              <td><a href="https://x.com/thsottiaux/status/2134916389551132815" target="_blank" rel="noopener noreferrer">https://x.com/thsottiaux/status/2134916389551132815</a></td>
+            </tr>
+            <tr>
+              <td>앤트로픽 내부: 연구원 1인당 에이전트 지출 $197→$23,000/일, AL4 비중 51%</td>
+              <td class="num-col">12-22 13:15</td>
+              <td class="url-cell"><a href="https://t.me/Samsung_Global_AI_SW/5397" target="_blank" rel="noopener noreferrer">삼성 5397</a></td>
+              <td><span class="badge badge-official">공식 확인</span> <span class="note">(회사 연구)</span></td>
+              <td>Anthropic <a href="https://www.anthropic.com/research/ai-changing-ai-research" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/research/ai-changing-ai-research</a></td>
+            </tr>
+            <tr>
+              <td>앤트로픽, Opus 5.6·Sonnet 5.6 출시(AA 65점, GPT-6.3 Astra 61점), API 가격 동일</td>
+              <td class="num-col">12-22 04:54</td>
+              <td class="url-cell"><a href="https://t.me/Samsung_Global_AI_SW/5387" target="_blank" rel="noopener noreferrer">삼성 5387</a></td>
+              <td><span class="badge badge-official">공식 확인</span></td>
+              <td>Anthropic <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></td>
+            </tr>
+            <tr>
+              <td>앤트로픽 내부 모델 Model 8에 14일 '자기개선 속도 제한' 시범</td>
+              <td class="num-col">12-22 10:45</td>
+              <td class="url-cell"><a href="https://t.me/Samsung_Global_AI_SW/5395" target="_blank" rel="noopener noreferrer">삼성 5395</a></td>
+              <td><span class="badge badge-official">공식 확인</span></td>
+              <td>Anthropic <a href="https://www.anthropic.com/news/piloting-a-speed-limit" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/piloting-a-speed-limit</a></td>
+            </tr>
+            <tr>
+              <td>METR 독립 평가: 앤트로픽 내부 에이전트 통제 취약점(모의 공격 861건 중 사전 차단 15%)·수조 토큰 소비</td>
+              <td class="num-col">12-23 07:35</td>
+              <td class="url-cell"><a href="https://t.me/Samsung_Global_AI_SW/5412" target="_blank" rel="noopener noreferrer">삼성 5412</a></td>
+              <td><span class="badge badge-official">공식 확인</span> <span class="note">(평가기관)</span></td>
+              <td>METR <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment" target="_blank" rel="noopener noreferrer">https://metr.org/blog/2026-12-22-anthropic-control-assessment</a></td>
+            </tr>
+            <tr>
+              <td>BofA: AI발 사이버 위협 대응 지출 분기당 <strong>$2억 증가</strong></td>
+              <td class="num-col">12-23 08:29</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21732" target="_blank" rel="noopener noreferrer">루팡 21732</a></td>
+              <td><span class="badge badge-press">언론 보도</span></td>
+              <td>Bloomberg <a href="https://www.bloomberg.com/news/articles/2026-12-22/bofa-ups-ai-defense-spending-by-200-million-a-quarter-ceo-says" target="_blank" rel="noopener noreferrer">https://www.bloomberg.com/news/articles/2026-12-22/bofa-ups-ai-defense-spending-by-200-million-a-quarter-ceo-says</a></td>
+            </tr>
+            <tr>
+              <td>미 에너지부, 중국·러시아산 <strong>변압기·전력망 부품 수입금지</strong> 규정 제안</td>
+              <td class="num-col">12-24 09:10</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21751" target="_blank" rel="noopener noreferrer">루팡 21751</a></td>
+              <td><span class="badge badge-press">언론 보도</span></td>
+              <td>Bloomberg <a href="https://www.bloomberg.com/news/articles/2026-12-23/us-proposes-rule-to-bar-some-imports-of-power-grid-components" target="_blank" rel="noopener noreferrer">https://www.bloomberg.com/news/articles/2026-12-23/us-proposes-rule-to-bar-some-imports-of-power-grid-components</a></td>
+            </tr>
+            <tr>
+              <td>RBC: MATCH 법안 영향 관리 가능, ASML 최악 전사 매출 ~10%</td>
+              <td class="num-col">12-23 08:41</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21733" target="_blank" rel="noopener noreferrer">루팡 21733</a></td>
+              <td><span class="badge badge-press">언론 보도</span> <span class="note">(증권사)</span></td>
+              <td>WFE 2~3년 두 자릿수 성장, 2027 장비주 매출 +31%·PER 18.6x</td>
+            </tr>
+            <tr>
+              <td>Etron 회장: 미 규제 "단기 악재·장기 호재", DRAM 부족 2029년까지</td>
+              <td class="num-col">12-23 11:15</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21738" target="_blank" rel="noopener noreferrer">루팡 21738</a></td>
+              <td><span class="badge badge-press">언론 보도</span></td>
+              <td>Digitimes <a href="https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&amp;id=0000779045_8ZL1KW5S38CKGM6F0HTB5" target="_blank" rel="noopener noreferrer">https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&amp;id=0000779045_8ZL1KW5S38CKGM6F0HTB5</a></td>
+            </tr>
+            <tr>
+              <td>미·중 무역 휴전 6개월 연장(2027-07-10까지)</td>
+              <td class="num-col">12-24 06:18</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21743" target="_blank" rel="noopener noreferrer">루팡 21743</a></td>
+              <td><span class="badge badge-official">공식 확인</span> <span class="note">(재무장관 성명)</span></td>
+              <td>FT <a href="https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5" target="_blank" rel="noopener noreferrer">https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5</a></td>
+            </tr>
+            <tr>
+              <td>OpenAI 하드웨어 9종(2027~28) 로드맵·도넛 첫해 1,000만 대 목표</td>
+              <td class="num-col">12-21 08:53</td>
+              <td class="url-cell"><a href="https://t.me/bornlupin/21696" target="_blank" rel="noopener noreferrer">루팡 21696</a></td>
+              <td><span class="badge badge-rumor">미확인 루머</span></td>
+              <td>공급망 전문가 회의 자료 기반, OpenAI 미확인. 工商時報 <a href="https://www.ctee.com.tw/news/20261221700063-439901" target="_blank" rel="noopener noreferrer">https://www.ctee.com.tw/news/20261221700063-439901</a></td>
+            </tr>
+            <tr>
+              <td>아마존, 외부 AI 쇼핑 에이전트(Instinct·메타 Muse·OpenAI) 개방</td>
+              <td class="num-col">12-22 06:29 / 12-26 07:51</td>
+              <td class="url-cell"><div class="url-list">
+                <a href="https://t.me/Samsung_Global_AI_SW/5388" target="_blank" rel="noopener noreferrer">삼성 5388</a>
+                <a href="https://t.me/Samsung_Global_AI_SW/5436" target="_blank" rel="noopener noreferrer">삼성 5436</a>
+              </div></td>
+              <td><span class="badge badge-official">공식 확인</span>/<span class="badge badge-press">언론 보도</span></td>
+              <td>FT <a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191" target="_blank" rel="noopener noreferrer">https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191</a></td>
+            </tr>
+            <tr>
+              <td>구글 딥마인드, Gemini Carbon·Neon에 암호 해독 안전장치 적용</td>
+              <td class="num-col">12-28 06:57</td>
+              <td class="url-cell"><a href="https://t.me/Samsung_Global_AI_SW/5447" target="_blank" rel="noopener noreferrer">삼성 5447</a></td>
+              <td><span class="badge badge-official">공식 확인</span></td>
+              <td>DeepMind <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini" target="_blank" rel="noopener noreferrer">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </details>
+
+  <details class="appendix">
+    <summary>
+      <span>6-2. 확인 불가·유의 사항</span>
+      <span class="badge-count">5항목</span>
+    </summary>
+    <div class="appendix-body">
+      <ul style="margin:0;padding-left:19px">
+        <li><strong>접근 제한</strong>: 두 채널 모두 없음(공개 미리보기 200). 단 비로그인 미리보기 특성상 <strong>ID 공백(삼성 19개, 루팡 5개)</strong> 게시글은 확인 불가(삭제 또는 비게시물). 댓글·반응·수정 이력은 수집하지 않았음.</li>
+        <li><strong>삼성 채널 요약 재게시</strong>: 본문이 "…"로 절단된 14건은 링크된 원문 기준으로 확인했다. 원문이 기간 이전(12-10~12-20)인 경우 게시일(12-21~28)과 사건일(12-10~20)을 분리 표기했다. 7건(<span class="mono">5262</span>·<span class="mono">5363</span>·<span class="mono">4592</span>·<span class="mono">5350</span>·<span class="mono">5118</span>·<span class="mono">5353</span>·<span class="mono">5374</span>) 중 4건(<span class="mono">5262</span>·<span class="mono">5363</span>·<span class="mono">5350</span>·<span class="mono">5374</span>)만 원문을 추가 조회했고, <span class="mono">4592</span>, <span class="mono">5118</span>, <span class="mono">5353</span>은 <strong>내용 미확인</strong>으로 요약문에 적힌 범위만 사용했다.</li>
+        <li><strong>유료 원문 직접 조회 불가</strong>: The Information·Bloomberg·FT·NYT·WSJ 원문은 유료라 직접 읽지 못했고, 공개 재전송·요약(TNW, Dealroom, Livemint, DNYUZ, Investing.com 등)과 1차 공시(SEC 10-Q/S-1·S-1/A, DART, S&amp;P, 회사 뉴스룸)로 교차검증했다.</li>
+        <li><strong>미확인·추정 수치</strong>: ① NYT 스페이스X $250B(익명 1명), ② OpenAI 2027 컴퓨팅 ≥$90B(The Information 추산), ③ OpenAI 하드웨어 9종(공급망 전언), ④ 메리츠·KB·JPM·RBC·Etron 전망(증권사 추정), ⑤ "2028년 공급 충족률 &lt;70%"(메리츠), ⑥ 머스크 3.6T 학습 20일·2.5×10²⁶ FLOPs(자체 발표, 독립 검증 없음), ⑦ OpenAI Voyager 커널 최적화 -72%(시뮬레이션·벤치마크).</li>
+        <li><strong>제외한 카테고리</strong>: 모델 성능·출시(Opus 5.6, GPT-Ada 등), 안전·정렬(EIM-1, METR), 암호학·양자내성, 휴머노이드·우주(테슬라 옵티머스, 스타십 발사), 소비자 AI·커머스, 한국 정치·개별 기업 소송 등은 AI 인프라·반도체 수요 직결성이 낮아 핵심 10건에서 제외하고 일부만 부록에 기재.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="appendix">
+    <summary>
+      <span>6-3. 산출물 경로</span>
+      <span class="badge-count">원본 데이터</span>
+    </summary>
+    <div class="appendix-body">
+      <ul style="margin:0;padding-left:19px">
+        <li>원본 HTML(페이지별): <span class="mono">tmp_work/ai_infra_weekly_20261228/raw/</span> (삼성 4개, 루팡 5개)</li>
+        <li>원문 보강 조회: <span class="mono">tmp_work/ai_infra_weekly_20261228/raw_embed/</span> (<span class="mono">Samsung_5262</span>, <span class="mono">5363</span>, <span class="mono">5350</span>, <span class="mono">5374</span>)</li>
+        <li>통합 데이터셋(JSON): <span class="mono">tmp_work/ai_infra_weekly_20261228/tg_posts_all.json</span></li>
+        <li>기간 내 게시글 텍스트 덤프: <span class="mono">tmp_work/ai_infra_weekly_20261228/Samsung_Global_AI_SW_posts_window.txt</span>, <span class="mono">bornlupin_posts_window.txt</span></li>
+        <li>수집 로그: <span class="mono">Samsung_Global_AI_SW_fetch_log.json</span>, <span class="mono">bornlupin_fetch_log.json</span></li>
+        <li>수집·파싱·가공 스크립트: <span class="mono">fetch_pages.py</span>, <span class="mono">parse_tg.py</span>, <span class="mono">build_dataset.py</span></li>
+        <li><strong>최종 리포트</strong>: <span class="mono">reports/ai-infra-semi-weekly-20261228.md</span></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+</div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">AI Infra &amp; Semiconductor Weekly</div>
+      <div>매주 월요일 08:00 KST 발행 · 임원 주간보고(Executive Briefing)용 정적 리포트</div>
+      <div>데이터 원천: 삼성 이영진 글로벌 AI/SW(<span class="mono">Samsung_Global_AI_SW</span>) · 루팡(<span class="mono">bornlupin</span>) 공개 텔레그램 채널 및 각 항목에 표기한 1차·외부 출처</div>
+    </div>
+    <div>
+      <div class="footer-links">
+        <a href="../issues/2026-12-28.html">이 호 아카이브</a>
+        <a href="../issues/index.json">issues/index.json</a>
+        <a href="https://github.com/pooh4-collab/A" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
+      </div>
+      <div style="margin-top:6px">이슈 날짜: 2026-12-28 (월) · 조사 기간 2026-12-21 ~ 2026-12-28 · 작성 기준 2026-12-28 08:05 KST</div>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="to-top" id="toTop" aria-label="맨 위로 이동" title="맨 위로">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script>window.__ISSUES__ = [{"date": "2026-12-28", "title": "AI 인프라 자금조달의 균열과 메모리 실수요 — 2027년 1분기, 누가 위험을 지는가", "period": "2026-12-21 ~ 2026-12-28", "path": "issues/2026-12-28.html"}];</script>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
