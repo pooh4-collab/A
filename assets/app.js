@@ -42,7 +42,8 @@
       // On an archive page, sibling issues live in the same folder.
       var here = body.getAttribute("data-page") || "index";
       if (here === "archive" && target.indexOf("issues/") === 0) {
-        target = target.slice("issues/".length);
+        window.location.href = target.slice("issues/".length);
+        return;
       }
       window.location.href = BASE + target;
     });

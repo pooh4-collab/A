@@ -74,7 +74,7 @@
       </span>
       <span class="meta-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
-        <span><strong>필수 모니터링 채널 (2개 한정)</strong> 삼성 이영진 글로벌 AI/SW · 루팡</span>
+        <span><strong>필수 모니터링 채널 (2개 한정)</strong> <a href="https://t.me/s/Samsung_Global_AI_SW" target="_blank" rel="noopener noreferrer">삼성 이영진 글로벌 AI/SW</a> · <a href="https://t.me/s/bornlupin" target="_blank" rel="noopener noreferrer">루팡</a></span>
       </span>
     </div>
   </div>
@@ -316,7 +316,7 @@
   <h3 class="sub-head" id="method">1-1. 수집 방법</h3>
   <div class="card">
     <ul style="margin:0;padding-left:19px">
-      <li>두 채널의 공개 미리보기(<span class="mono">https://t.me/s/{채널}</span>)를 <strong>순차 요청</strong>(Python urllib, 요청 간 약 1.8초 대기, 병렬 요청 없음)으로 가져왔고, <strong><span class="mono">?before={최소 게시글번호}</span></strong> 페이지네이션으로 대상 기간 시작(2026-12-21 00:00 KST) 이전 게시물이 나올 때까지 거슬러 올라갔다.</li>
+      <li>두 채널의 공개 미리보기(<a href="https://t.me/s/Samsung_Global_AI_SW" target="_blank" rel="noopener noreferrer">https://t.me/s/Samsung_Global_AI_SW</a> · <a href="https://t.me/s/bornlupin" target="_blank" rel="noopener noreferrer">https://t.me/s/bornlupin</a>, 형식 <span class="mono">https://t.me/s/{채널}</span>)를 <strong>순차 요청</strong>(Python urllib, 요청 간 약 1.8초 대기, 병렬 요청 없음)으로 가져왔고, <strong><span class="mono">?before={최소 게시글번호}</span></strong> 페이지네이션으로 대상 기간 시작(2026-12-21 00:00 KST) 이전 게시물이 나올 때까지 거슬러 올라갔다.</li>
       <li>모든 응답은 <strong>HTTP 200</strong>(로그인·차단·리다이렉트 없음). 원본 HTML은 <span class="mono">tmp_work/ai_infra_weekly_20261228/raw/</span>에, 파싱 결과는 <span class="mono">tmp_work/ai_infra_weekly_20261228/tg_posts_all.json</span> 및 채널별 <span class="mono">*_posts_window.txt</span>에 저장했다.</li>
       <li>게시 시각은 각 게시글의 <span class="mono">&lt;time datetime&gt;</span>(UTC)을 <strong>KST로 변환</strong>했다. (예: 2026-12-23T21:09Z → 2026-12-24 06:09 KST)</li>
       <li>삼성 채널의 다수 게시글은 본문이 "…"로 잘린 <strong>요약 재게시(teaser)</strong> 형태이며, 링크로 원문 게시글을 가리킨다. 삼성 채널에서 본문이 잘린 요약 재게시는 <strong>14건</strong>이며, 이 중 원문이 조회 기간 이전인 7건(<span class="mono">5262, 5363, 4592, 5350, 5118, 5353, 5374</span>) 가운데 4건(<span class="mono">5262, 5363, 5350, 5374</span>)은 해당 채널의 원문 게시글을 <span class="mono">?embed=1</span>로 추가 조회해 사실관계를 확인했다(원문 게시일을 함께 표기). <span class="mono">4592, 5118, 5353</span>은 추가 조회하지 않아 요약문 범위만 사용했다.</li>
